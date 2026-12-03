@@ -1,0 +1,3292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatima Zahra L. — UI/UX Designer | SaaS &amp; Tech · First-Principles Interface Craft</title>
+  <meta name="description" content="Fatima Zahra L. is a UI/UX Designer ($30.00/hr, Agadir, Morocco, GMT+1) bringing Applied Physics clarity to SaaS applications, data-dense dashboards, and technical product systems.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       STUDIO DESIGN SYSTEM — MODERN SAAS & TECH PRODUCT STUDIO
+       Obsidian (#07080B / #0E1117 / #151923) · Crisp Porcelain (#F7F8FA / #FFFFFF)
+       Ink (#0B0F19) · Slate (#4B5563) · Electric Cobalt (#2563EB / #3B82F6 / #38BDF8)
+       Status Emerald (#0E8A65 / #10B981) reserved for verified badges & 5.0★ proof
+       ========================================================================== */
+    :root {
+      --bg-obsidian:       #07080B;
+      --bg-obsidian-elev:  #0E1117;
+      --bg-obsidian-card:  #151923;
+      --bg-porcelain:      #F7F8FA;
+      --bg-paper:          #FFFFFF;
+      --bg-surface-tint:   #EDF0F5;
+
+      --ink-dark:          #0B0F19;
+      --ink-slate:         #4B5563;
+      --ink-light:         #F8FAFC;
+      --ink-light-muted:   #94A3B8;
+
+      --accent:            #2563EB;
+      --accent-hover:      #1D4ED8;
+      --accent-on-dark:    #3B82F6;
+      --accent-cyan:       #38BDF8;
+
+      --emerald:           #0E8A65;
+      --emerald-on-dark:   #10B981;
+
+      --hairline-light:    rgba(11, 15, 25, 0.10);
+      --hairline-dark:     rgba(255, 255, 255, 0.11);
+
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-serif:   'Instrument Serif', Georgia, serif;
+      --font-body:    'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono:    'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+      --max-w: 1320px;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      background: var(--bg-obsidian);
+      color: var(--ink-dark);
+    }
+
+    body {
+      font-family: var(--font-body);
+      line-height: 1.65;
+      background: var(--bg-porcelain);
+      color: var(--ink-dark);
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+    input, select, textarea { font-family: inherit; }
+
+    section[id], div[id], .filter-tab { scroll-margin-top: 84px; }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-on-dark);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--accent);
+      color: #FFFFFF;
+      padding: 0.75rem 1.25rem;
+      font-weight: 600;
+      z-index: 4000;
+    }
+    .skip-link:focus { left: 1rem; top: 1rem; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 4vw, 3.25rem);
+    }
+
+    /* GPU Scroll Progress Indicator */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      transform: scaleX(0);
+      transform-origin: left center;
+      will-change: transform;
+      z-index: 3500;
+      background: linear-gradient(90deg, var(--accent) 0%, var(--accent-on-dark) 50%, var(--accent-cyan) 100%);
+      pointer-events: none;
+    }
+
+    /* Editorial Typography Utilities */
+    .mono-tag {
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .surface-dark .mono-tag { color: var(--accent-cyan); }
+
+    .display-xl {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 4.1vw, 3.65rem);
+      font-weight: 700;
+      line-height: 1.03;
+      letter-spacing: -0.045em;
+    }
+
+    .serif-italic {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.08em;
+      letter-spacing: -0.01em;
+    }
+
+    .accent-ink { color: var(--accent); }
+    .surface-dark .accent-ink { color: var(--accent-cyan); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 0.86rem 1.5rem;
+      border-radius: 6px;
+      font-family: var(--font-display);
+      font-size: 0.86rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      transition: background 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease), transform 0.25s var(--ease);
+      white-space: nowrap;
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 8px 24px -8px rgba(37, 99, 235, 0.55);
+    }
+    .btn-accent:hover {
+      background: var(--accent-hover);
+      box-shadow: 0 12px 28px -8px rgba(59, 130, 246, 0.65);
+      transform: translateY(-1px);
+    }
+
+    .btn-wire-dark {
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--ink-light);
+      background: rgba(255, 255, 255, 0.03);
+    }
+    .btn-wire-dark:hover { border-color: rgba(255, 255, 255, 0.42); background: rgba(255, 255, 255, 0.08); }
+
+    /* Subtle Registration Crosshair Accent */
+    .reg-mark {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-slate);
+      user-select: none;
+    }
+    .surface-dark .reg-mark { color: rgba(255, 255, 255, 0.35); }
+
+    /* ==========================================================================
+       01. HEADER
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 950;
+      background: rgba(7, 8, 11, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--hairline-dark);
+      color: var(--ink-light);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 1.5rem;
+    }
+
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      min-width: 0;
+    }
+
+    .wordmark-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      flex-shrink: 0;
+    }
+
+    .wordmark-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .wordmark-meta strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #FFFFFF;
+      line-height: 1.15;
+    }
+
+    .wordmark-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      color: var(--ink-light-muted);
+    }
+
+    .dot-live {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--emerald-on-dark);
+      flex-shrink: 0;
+    }
+
+    .primary-nav {
+      display: flex;
+      align-items: center;
+      gap: 2.25rem;
+    }
+
+    .primary-nav a {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--ink-light-muted);
+      transition: color 0.2s ease;
+    }
+    .primary-nav a:hover { color: #FFFFFF; }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 38px;
+      height: 38px;
+      border: 1px solid var(--hairline-dark);
+      border-radius: 6px;
+      color: #FFFFFF;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+    }
+
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      background: var(--bg-obsidian-elev);
+      border-bottom: 1px solid var(--hairline-dark);
+      padding: 0.75rem clamp(1.25rem, 4vw, 3.25rem) 1.25rem;
+    }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a {
+      padding: 0.78rem 0;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-light);
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+    .mobile-drawer a:last-child { border-bottom: none; }
+
+    /* ==========================================================================
+       02. HERO — APPLIED PHYSICS + SIGNAL ISOLATION STAGE
+       ========================================================================== */
+    .hero-band {
+      position: relative;
+      background:
+        radial-gradient(circle at 74% 26%, rgba(37, 99, 235, 0.16), transparent 46%),
+        radial-gradient(circle at 20% 78%, rgba(56, 189, 248, 0.08), transparent 44%),
+        var(--bg-obsidian);
+      color: var(--ink-light);
+      padding: clamp(3.25rem, 5.5vw, 5rem) 0 clamp(3.5rem, 6vw, 5.25rem);
+      overflow: hidden;
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+
+    /* Subtle Architectural Coordinate Grid + Signal Canvas */
+    .hero-band::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse at 65% 45%, #000 35%, transparent 82%);
+      -webkit-mask-image: radial-gradient(ellipse at 65% 45%, #000 35%, transparent 82%);
+      pointer-events: none;
+    }
+
+    #physicsFieldCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.65;
+    }
+
+    .hero-wrap {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: clamp(2.5rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    .hero-h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.55rem, 4.6vw, 4.35rem);
+      font-weight: 700;
+      line-height: 1.01;
+      letter-spacing: -0.045em;
+      color: #FFFFFF;
+      margin: 1rem 0 1.4rem;
+    }
+
+    .hero-thesis {
+      font-size: 1.04rem;
+      color: var(--ink-light-muted);
+      line-height: 1.68;
+      max-width: 50ch;
+      margin-bottom: 2rem;
+    }
+    .hero-thesis strong { color: #FFFFFF; font-weight: 600; }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-specs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, auto));
+      justify-content: start;
+      gap: 2.25rem;
+      padding-top: 1.35rem;
+      border-top: 1px solid var(--hairline-dark);
+    }
+
+    .hero-specs small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.63rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-light-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .hero-specs strong {
+      font-family: var(--font-display);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    /* Art-Directed Dual-Plane Console Stage */
+    .hero-stage-perspective {
+      perspective: 1600px;
+      position: relative;
+      padding-bottom: 1.5rem;
+    }
+
+    .hero-stage-plane {
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.35s var(--ease);
+    }
+
+    .browser-console {
+      background: var(--bg-obsidian-elev);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 36px 80px -28px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(59, 130, 246, 0.08);
+    }
+
+    .console-chrome {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.65rem 0.95rem;
+      border-bottom: 1px solid var(--hairline-dark);
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      color: var(--ink-light-muted);
+    }
+
+    .chrome-dots {
+      display: inline-flex;
+      gap: 5px;
+      align-items: center;
+    }
+    .chrome-dots span {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.22);
+    }
+    .chrome-dots span:first-child { background: var(--accent-cyan); }
+
+    .console-viewport {
+      display: block;
+      width: 100%;
+      background: #050608;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .console-viewport img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      transition: transform 0.6s var(--ease), opacity 0.25s ease;
+    }
+    .console-viewport:hover img { transform: scale(1.018); }
+
+    .console-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      padding: 0.78rem 0.95rem;
+      border-top: 1px solid var(--hairline-dark);
+      background: var(--bg-obsidian-card);
+    }
+
+    .view-pills {
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .view-pill {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      padding: 0.28rem 0.56rem;
+      border: 1px solid var(--hairline-dark);
+      border-radius: 4px;
+      color: var(--ink-light-muted);
+      transition: all 0.2s var(--ease);
+    }
+    .view-pill.active,
+    .view-pill:hover {
+      border-color: var(--accent-on-dark);
+      color: #FFFFFF;
+      background: rgba(37, 99, 235, 0.24);
+    }
+
+    .inspect-link {
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+    }
+    .inspect-link:hover { text-decoration: underline; }
+
+    /* Overlapping Inset Plane in Hero (anchored above console-bar so all view pills stay unobstructed) */
+    @keyframes gentleFloat {
+      0%, 100% { transform: translate3d(0, 0, 34px); }
+      50%      { transform: translate3d(0, -6px, 34px); }
+    }
+
+    .hero-inset-plane {
+      position: absolute;
+      right: -18px;
+      bottom: 54px;
+      width: 33%;
+      background: var(--bg-obsidian-elev);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 6px;
+      padding: 0.35rem;
+      box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.85);
+      transform: translate3d(0, 0, 34px);
+      animation: gentleFloat 6s ease-in-out infinite;
+      will-change: transform;
+      pointer-events: none;
+    }
+
+    .hero-stage-perspective:hover .hero-inset-plane {
+      animation-play-state: paused;
+    }
+
+    .hero-inset-plane img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-radius: 3px;
+    }
+
+    .hero-inset-caption {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      color: var(--ink-light-muted);
+      padding: 0.32rem 0.2rem 0.1rem;
+    }
+
+    /* Calibration Ribbon separating Hero & Work */
+    .calibration-strip {
+      background: #050609;
+      border-bottom: 1px solid var(--hairline-dark);
+      padding: 0.85rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      color: var(--ink-light-muted);
+    }
+
+    .calibration-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+    }
+
+    /* ==========================================================================
+       03. EDITORIAL CASE STUDIES (EXPRESSIVE ASYMMETRY & ART-DIRECTED STAGES)
+       ========================================================================== */
+    .work-band {
+      background: var(--bg-porcelain);
+      color: var(--ink-dark);
+      padding: clamp(4.5rem, 7vw, 7.25rem) 0;
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .section-head-split {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2.5rem;
+      align-items: end;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .section-lead {
+      font-size: 1rem;
+      color: var(--ink-slate);
+      line-height: 1.65;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.4rem 0 2.75rem;
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .filter-tab {
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      font-weight: 600;
+      padding: 0.48rem 0.95rem;
+      border-radius: 9999px;
+      border: 1px solid var(--hairline-light);
+      color: var(--ink-slate);
+      transition: all 0.22s var(--ease);
+    }
+    .filter-tab:hover { border-color: var(--ink-dark); color: var(--ink-dark); }
+    .filter-tab.active {
+      background: var(--bg-obsidian);
+      border-color: var(--bg-obsidian);
+      color: #FFFFFF;
+    }
+
+    /* ---------- SHOWCASE 01: PANORAMIC OVERLAPPING EXHIBITION ---------- */
+    .panoramic-case {
+      padding: clamp(3rem, 5vw, 4.75rem) 0;
+      border-bottom: 1px solid var(--hairline-light);
+      position: relative;
+    }
+
+    .panoramic-header {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 1.5rem 2.5rem;
+      align-items: end;
+      margin-bottom: 1.75rem;
+    }
+
+    .ghost-numeral {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(3.5rem, 6vw, 5.25rem);
+      line-height: 0.8;
+      color: var(--accent);
+      opacity: 0.9;
+    }
+
+    .panoramic-stage {
+      background: var(--bg-obsidian-elev);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 8px;
+      padding: clamp(0.85rem, 2vw, 1.5rem);
+      position: relative;
+      box-shadow: 0 28px 60px -24px rgba(7, 8, 11, 0.35);
+    }
+
+    .panoramic-stage-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      padding-bottom: 0.85rem;
+      margin-bottom: 0.85rem;
+      border-bottom: 1px solid var(--hairline-dark);
+      color: var(--ink-light-muted);
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+    }
+
+    .panoramic-grid-view {
+      display: grid;
+      grid-template-columns: 1.55fr 0.65fr;
+      gap: 1rem;
+      align-items: stretch;
+    }
+
+    .panoramic-main-btn {
+      display: block;
+      width: 100%;
+      background: #06080B;
+      border: 1px solid var(--hairline-dark);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .panoramic-main-btn img {
+      width: 100%;
+      aspect-ratio: 16 / 9.4;
+      object-fit: contain;
+      transition: transform 0.55s var(--ease);
+    }
+    .panoramic-main-btn:hover img { transform: scale(1.015); }
+
+    .panoramic-rail {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      justify-content: space-between;
+    }
+
+    .rail-thumb {
+      display: grid;
+      grid-template-columns: 84px 1fr;
+      gap: 0.65rem;
+      align-items: center;
+      padding: 0.42rem;
+      border: 1px solid var(--hairline-dark);
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.02);
+      text-align: left;
+      transition: all 0.2s var(--ease);
+    }
+
+    .rail-thumb img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border-radius: 2px;
+    }
+
+    .rail-thumb span {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      color: var(--ink-light-muted);
+      line-height: 1.35;
+    }
+
+    .rail-thumb.active,
+    .rail-thumb:hover {
+      border-color: var(--accent-on-dark);
+      background: rgba(37, 99, 235, 0.16);
+    }
+    .rail-thumb.active span { color: #FFFFFF; }
+
+    .panoramic-narrative-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--hairline-light);
+    }
+
+    .narrative-col small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    .narrative-col p {
+      font-size: 0.88rem;
+      color: var(--ink-dark);
+      line-height: 1.58;
+    }
+
+    /* ---------- SHOWCASES 02, 03, 04: ASYMMETRIC EDITORIAL SPREADS ---------- */
+    .editorial-spread {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: clamp(1.75rem, 3.5vw, 3.75rem);
+      align-items: center;
+      padding: clamp(3rem, 5vw, 4.75rem) 0;
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .spread-copy  { grid-column: 1 / span 5; }
+    .spread-stage { grid-column: 6 / span 7; }
+
+    .editorial-spread.flip .spread-stage { grid-column: 1 / span 7; order: 1; }
+    .editorial-spread.flip .spread-copy  { grid-column: 8 / span 5; order: 2; }
+
+    /* NAZEEH Physical Print + Floating Smartphone Composition */
+    .nazeeh-table-stage {
+      background: var(--bg-surface-tint);
+      border: 1px solid var(--hairline-light);
+      border-radius: 8px;
+      padding: clamp(1.15rem, 2.5vw, 2rem);
+      position: relative;
+    }
+
+    .nazeeh-composition {
+      display: grid;
+      grid-template-columns: 1.25fr 0.72fr;
+      gap: 1.15rem;
+      align-items: end;
+    }
+
+    .print-folio {
+      background: #FFFFFF;
+      border: 1px solid rgba(17, 19, 24, 0.16);
+      border-radius: 3px;
+      box-shadow: -8px 14px 32px -14px rgba(17, 19, 24, 0.24);
+      overflow: hidden;
+      display: block;
+      width: 100%;
+    }
+
+    .print-folio img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      transition: transform 0.5s var(--ease);
+    }
+    .print-folio:hover img { transform: scale(1.02); }
+
+    .phone-chassis {
+      background: var(--bg-obsidian);
+      border-radius: 20px;
+      padding: 0.45rem;
+      border: 1.5px solid #2C3240;
+      box-shadow: 0 24px 44px -16px rgba(11, 13, 16, 0.5);
+    }
+
+    .phone-notch {
+      width: 34%;
+      height: 5px;
+      border-radius: 99px;
+      background: #232833;
+      margin: 0.15rem auto 0.35rem;
+    }
+
+    .phone-screen-btn {
+      display: block;
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .phone-screen-btn img {
+      width: 100%;
+      aspect-ratio: 9 / 13.5;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .stage-switcher-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--hairline-light);
+    }
+
+    .mini-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+
+    .mini-pill {
+      font-family: var(--font-mono);
+      font-size: 0.63rem;
+      padding: 0.26rem 0.55rem;
+      border: 1px solid var(--hairline-light);
+      border-radius: 3px;
+      color: var(--ink-slate);
+      background: rgba(255, 255, 255, 0.55);
+      transition: all 0.2s ease;
+    }
+    .mini-pill.active,
+    .mini-pill:hover {
+      background: var(--bg-obsidian);
+      border-color: var(--bg-obsidian);
+      color: #FFFFFF;
+    }
+
+    /* Zero-Trust Dual-Plane Blueprint Stage */
+    .blueprint-stage {
+      background:
+        linear-gradient(to right, rgba(59, 130, 246, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(59, 130, 246, 0.06) 1px, transparent 1px),
+        var(--bg-obsidian-elev);
+      background-size: 32px 32px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: 1.25rem 1.25rem 2.25rem;
+      position: relative;
+    }
+
+    .blueprint-main {
+      display: block;
+      width: 90%;
+      border: 1px solid var(--hairline-dark);
+      border-radius: 4px;
+      overflow: hidden;
+      background: #050608;
+    }
+
+    .blueprint-main img {
+      width: 100%;
+      aspect-ratio: 16 / 9.5;
+      object-fit: cover;
+      transition: transform 0.5s var(--ease);
+    }
+    .blueprint-main:hover img { transform: scale(1.018); }
+
+    .blueprint-overlay {
+      position: absolute;
+      right: 1.25rem;
+      bottom: 1rem;
+      width: 44%;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      border-radius: 5px;
+      overflow: hidden;
+      background: #090C12;
+      box-shadow: 0 24px 48px -10px rgba(0, 0, 0, 0.78);
+    }
+
+    .blueprint-overlay img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+
+    /* Paid Client Museum Mat Stage */
+    .editorial-spread.is-paid {
+      border-left: 3px solid var(--emerald);
+      padding-left: clamp(1rem, 2.5vw, 2rem);
+    }
+
+    .gallery-mat {
+      background: #FFFFFF;
+      border: 1px solid rgba(14, 138, 101, 0.35);
+      border-radius: 4px;
+      padding: clamp(0.85rem, 2vw, 1.35rem);
+      box-shadow: 0 18px 40px -24px rgba(17, 19, 24, 0.25);
+    }
+
+    .gallery-mat-frame {
+      display: block;
+      width: 100%;
+      border: 1px solid var(--hairline-light);
+      overflow: hidden;
+    }
+
+    .gallery-mat-frame img {
+      width: 100%;
+      aspect-ratio: 16 / 9.5;
+      object-fit: contain;
+      background: #FAF9F6;
+      transition: transform 0.5s var(--ease);
+    }
+    .gallery-mat-frame:hover img { transform: scale(1.015); }
+
+    /* Shared Case Ledger inside Spreads */
+    .case-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-slate);
+      margin-bottom: 0.55rem;
+    }
+    .case-kicker.verified { color: var(--emerald); }
+
+    .case-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.3vw, 2.05rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--ink-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .case-desc {
+      font-size: 0.94rem;
+      color: var(--ink-slate);
+      line-height: 1.62;
+      margin-bottom: 1.3rem;
+    }
+
+    .case-dl { border-top: 1px solid var(--hairline-light); }
+
+    .case-dl-row {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 0.85rem;
+      padding: 0.68rem 0;
+      border-bottom: 1px solid var(--hairline-light);
+      align-items: baseline;
+    }
+
+    .case-dl-row dt {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+    .is-paid .case-dl-row dt { color: var(--emerald); }
+
+    .case-dl-row dd {
+      font-size: 0.84rem;
+      color: var(--ink-dark);
+      line-height: 1.5;
+    }
+
+    .case-note {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      color: var(--ink-slate);
+      margin-top: 0.8rem;
+      line-height: 1.5;
+    }
+
+    .case-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.15rem;
+    }
+
+    .case-meta-mono {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--ink-slate);
+    }
+
+    .case-link-btn {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      border-bottom: 1px solid transparent;
+      padding: 0.25rem 0;
+      transition: border-color 0.2s ease;
+    }
+    .case-link-btn:hover { border-bottom-color: var(--accent); }
+
+    /* ---------- SHOWCASES 05 & 06: STAGGERED EXPLORATION FOLIO ---------- */
+    .explorations-section {
+      padding-top: clamp(3rem, 5vw, 4.5rem);
+    }
+
+    .staggered-folio {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      border-top: 1px solid var(--hairline-light);
+      border-bottom: 1px solid var(--hairline-light);
+      margin-top: 1.75rem;
+    }
+
+    .folio-item {
+      padding: 2.25rem 2.25rem 2.25rem 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.35rem;
+    }
+
+    .folio-item + .folio-item {
+      padding: 3.75rem 0 2.25rem 2.25rem;
+      border-left: 1px solid var(--hairline-light);
+    }
+
+    .binder-stage {
+      background: var(--bg-obsidian-elev);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: 6px;
+      padding: 0.75rem;
+    }
+
+    .binder-screen {
+      display: block;
+      width: 100%;
+      background: #050608;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .binder-screen img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      transition: transform 0.5s var(--ease);
+    }
+    .binder-screen:hover img { transform: scale(1.018); }
+
+    .binder-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 0.6rem;
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      color: var(--ink-light-muted);
+    }
+
+    /* ==========================================================================
+       04. APPROACH — SIGNAL VS. NOISE INTERACTIVE LABORATORY
+       ========================================================================== */
+    .approach-band {
+      background:
+        radial-gradient(circle at 82% 22%, rgba(56, 189, 248, 0.08), transparent 44%),
+        radial-gradient(circle at 16% 78%, rgba(37, 99, 235, 0.11), transparent 45%),
+        var(--bg-obsidian);
+      color: var(--ink-light);
+      padding: clamp(4.5rem, 7vw, 7rem) 0;
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+
+    .stages-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border-top: 1px solid var(--hairline-dark);
+      border-bottom: 1px solid var(--hairline-dark);
+      margin: 2.75rem 0 3.25rem;
+    }
+
+    .stage-item {
+      padding: 1.65rem 1.25rem;
+      border-right: 1px solid var(--hairline-dark);
+      text-align: left;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      transition: background 0.25s var(--ease);
+    }
+    .stage-item:last-child { border-right: none; }
+
+    .stage-item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent-on-dark), var(--accent-cyan));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s var(--ease);
+    }
+    .stage-item.active::before,
+    .stage-item:hover::before { transform: scaleX(1); }
+    .stage-item.active,
+    .stage-item:hover { background: rgba(59, 130, 246, 0.06); }
+
+    .stage-code {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+    }
+
+    .stage-item h3 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .stage-item p {
+      font-size: 0.81rem;
+      color: var(--ink-light-muted);
+      line-height: 1.55;
+    }
+
+    .signal-lab {
+      display: grid;
+      grid-template-columns: 0.86fr 1.14fr;
+      gap: clamp(2rem, 4vw, 4rem);
+      align-items: center;
+    }
+
+    .signal-switch {
+      display: inline-flex;
+      border: 1px solid var(--hairline-dark);
+      border-radius: 4px;
+      padding: 0.25rem;
+      background: #07090C;
+      margin-top: 1.15rem;
+    }
+
+    .signal-btn {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 3px;
+      color: var(--ink-light-muted);
+      transition: all 0.2s ease;
+    }
+    .signal-btn.active { background: var(--accent); color: #FFFFFF; }
+    .signal-btn.active.clean { background: var(--accent); color: #FFFFFF; }
+
+    .signal-console {
+      background: var(--bg-obsidian-elev);
+      border: 1px solid var(--hairline-dark);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .signal-console-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.65rem 1rem;
+      border-bottom: 1px solid var(--hairline-dark);
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      color: var(--ink-light-muted);
+      background: var(--bg-obsidian-card);
+    }
+
+    .signal-table-head,
+    .signal-row {
+      display: grid;
+      grid-template-columns: 1.05fr 0.85fr 0.95fr 0.7fr;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      align-items: center;
+    }
+
+    .signal-table-head {
+      font-size: 0.62rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-light-muted);
+      border-bottom: 1px solid var(--hairline-dark);
+    }
+
+    .signal-row {
+      font-size: 0.74rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      transition: background 0.2s ease;
+    }
+    .signal-row:last-child { border-bottom: none; }
+
+    .signal-console.is-noise .signal-table-head { display: none; }
+    .signal-console.is-noise .signal-row {
+      grid-template-columns: 1fr 1fr;
+      color: #94A3B8;
+      font-size: 0.69rem;
+      border-bottom-style: dashed;
+    }
+
+    /* ==========================================================================
+       05. CREDENTIALS, EXPERIENCE & VERIFIED UPWORK PROOF
+       ========================================================================== */
+    .credentials-band {
+      background: var(--bg-porcelain);
+      color: var(--ink-dark);
+      padding: clamp(4.5rem, 7vw, 7rem) 0;
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .dossier-layout {
+      display: grid;
+      grid-template-columns: 4.2fr 7.8fr;
+      gap: clamp(2.25rem, 4.5vw, 4.75rem);
+      align-items: start;
+      padding-bottom: clamp(3rem, 5vw, 4.5rem);
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .portrait-mat {
+      background: var(--bg-paper);
+      border: 1px solid var(--hairline-light);
+      border-radius: 6px;
+      padding: 0.75rem;
+    }
+
+    .portrait-frame {
+      overflow: hidden;
+      border-radius: 4px;
+      background: var(--bg-surface-tint);
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .portrait-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+      padding: 0.85rem 0.2rem 0.15rem;
+    }
+    .portrait-foot strong { font-family: var(--font-display); font-size: 0.96rem; font-weight: 700; }
+    .portrait-foot span { font-family: var(--font-mono); font-size: 0.68rem; color: var(--ink-slate); }
+
+    .cv-ledger {
+      margin-top: 1.75rem;
+      border-top: 1px solid var(--hairline-light);
+    }
+
+    .cv-row {
+      display: grid;
+      grid-template-columns: 175px 1fr;
+      gap: 1.5rem;
+      padding: 1.15rem 0;
+      border-bottom: 1px solid var(--hairline-light);
+    }
+
+    .cv-key {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      padding-top: 0.15rem;
+    }
+
+    .cv-list { display: flex; flex-direction: column; gap: 0.85rem; }
+
+    .cv-head-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.4rem 1.25rem;
+    }
+    .cv-head-line strong { font-family: var(--font-display); font-size: 0.96rem; font-weight: 700; }
+    .cv-head-line span { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-slate); }
+
+    .cv-note { font-size: 0.85rem; color: var(--ink-slate); margin-top: 0.15rem; }
+
+    .proof-split {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: clamp(2rem, 4.5vw, 4.5rem);
+      padding-top: clamp(3rem, 5vw, 4.5rem);
+      align-items: start;
+    }
+
+    .proof-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--emerald);
+      margin-bottom: 1rem;
+    }
+
+    .proof-quote {
+      font-family: var(--font-serif);
+      font-size: clamp(1.38rem, 2vw, 1.72rem);
+      line-height: 1.42;
+      color: var(--ink-dark);
+      padding-left: 1.25rem;
+      border-left: 2px solid var(--accent);
+      margin-bottom: 1.5rem;
+    }
+
+    .contract-table {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--hairline-light);
+    }
+
+    .contract-cell {
+      padding: 0.75rem 0.75rem 0.75rem 0;
+      border-bottom: 1px solid var(--hairline-light);
+    }
+    .contract-cell small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.63rem;
+      text-transform: uppercase;
+      color: var(--ink-slate);
+    }
+    .contract-cell strong {
+      font-family: var(--font-display);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .proof-console {
+      background: var(--bg-obsidian);
+      border-radius: 6px;
+      padding: 0.85rem;
+      color: var(--ink-light);
+    }
+
+    .ev-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.35rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .ev-tab {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 600;
+      text-align: left;
+      padding: 0.45rem 0.6rem;
+      border-radius: 3px;
+      border: 1px solid var(--hairline-dark);
+      color: var(--ink-light-muted);
+      transition: all 0.2s ease;
+    }
+    .ev-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .ev-frame {
+      display: block;
+      width: 100%;
+      background: #060709;
+      border-radius: 3px;
+      overflow: hidden;
+    }
+    .ev-frame img { width: 100%; height: 270px; object-fit: contain; }
+
+    .ev-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 0.65rem;
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      color: var(--ink-light-muted);
+    }
+
+    /* ==========================================================================
+       06. PROJECT INQUIRY & FOOTER
+       ========================================================================== */
+    .contact-band {
+      background:
+        radial-gradient(circle at 22% 24%, rgba(37, 99, 235, 0.14), transparent 46%),
+        radial-gradient(circle at 80% 75%, rgba(56, 189, 248, 0.06), transparent 45%),
+        var(--bg-obsidian);
+      color: var(--ink-light);
+      padding: clamp(4.5rem, 7vw, 6.5rem) 0 clamp(3.5rem, 6vw, 5rem);
+    }
+
+    .contact-split {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: clamp(2.5rem, 5vw, 4.5rem);
+      align-items: start;
+    }
+
+    .contact-ledger {
+      margin-top: 2rem;
+      border-top: 1px solid var(--hairline-dark);
+    }
+
+    .contact-line {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 1rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px solid var(--hairline-dark);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      align-items: baseline;
+    }
+    .contact-line span { color: var(--ink-light-muted); }
+    .contact-line strong,
+    .contact-line a { color: #FFFFFF; font-weight: 500; }
+    .contact-line a { text-decoration: underline; text-underline-offset: 3px; }
+
+    .inquiry-box {
+      background: var(--bg-obsidian-card);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 8px;
+      padding: clamp(1.4rem, 3vw, 2.15rem);
+    }
+
+    .form-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .field { margin-bottom: 1rem; }
+    .field label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-light-muted);
+      margin-bottom: 0.4rem;
+    }
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.72rem 0.85rem;
+      background: #080A0D;
+      border: 1px solid var(--hairline-dark);
+      border-radius: 4px;
+      color: #FFFFFF;
+      font-size: 0.88rem;
+      transition: border-color 0.2s ease;
+    }
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent-on-dark);
+    }
+
+    .site-footer {
+      background: #07080A;
+      color: var(--ink-light-muted);
+      border-top: 1px solid var(--hairline-dark);
+      padding: 1.4rem 0;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    /* ==========================================================================
+       INSPECTION MODAL (FOCUS-TRAPPED)
+       ========================================================================== */
+    .studio-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 2500;
+      background: rgba(6, 7, 10, 0.92);
+      backdrop-filter: blur(12px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(0.75rem, 2.5vw, 1.75rem);
+    }
+    .studio-modal.active { display: flex; }
+
+    .studio-shell {
+      width: 100%;
+      max-width: 1240px;
+      max-height: 92vh;
+      background: var(--bg-obsidian);
+      border: 1px solid var(--hairline-dark);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      animation: modalIn 0.28s var(--ease) both;
+    }
+
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(8px) scale(0.985); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .studio-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 1.25rem;
+      background: var(--bg-obsidian-elev);
+      border-bottom: 1px solid var(--hairline-dark);
+      color: #FFFFFF;
+      gap: 1rem;
+    }
+
+    .studio-nav-btn {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.38rem 0.78rem;
+      border-radius: 3px;
+      border: 1px solid var(--hairline-dark);
+      color: #FFFFFF;
+    }
+    .studio-nav-btn:hover { background: var(--accent); border-color: var(--accent); }
+
+    .studio-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 3px;
+      border: 1px solid var(--hairline-dark);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .studio-close:hover { background: var(--accent); border-color: var(--accent); }
+
+    .studio-body {
+      display: grid;
+      grid-template-columns: 1.48fr 0.76fr;
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .studio-stage {
+      background: #060709;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      min-height: 0;
+    }
+
+    .studio-viewport {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0B0D11;
+      border: 1px solid var(--hairline-dark);
+      border-radius: 4px;
+      padding: 0.5rem;
+    }
+
+    .studio-viewport img {
+      max-width: 100%;
+      max-height: 58vh;
+      object-fit: contain;
+    }
+
+    .studio-strip {
+      display: flex;
+      gap: 0.4rem;
+      overflow-x: auto;
+    }
+
+    .film-thumb {
+      width: 80px;
+      height: 50px;
+      flex-shrink: 0;
+      border-radius: 3px;
+      overflow: hidden;
+      border: 1.5px solid transparent;
+      opacity: 0.52;
+    }
+    .film-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .film-thumb.active { opacity: 1; border-color: var(--accent-cyan); }
+
+    .studio-sidebar {
+      background: var(--bg-obsidian-elev);
+      border-left: 1px solid var(--hairline-dark);
+      padding: 1.25rem;
+      overflow-y: auto;
+      color: var(--ink-light);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .studio-sidebar small {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-cyan);
+      margin-bottom: 0.2rem;
+    }
+
+    .studio-sidebar p { font-size: 0.84rem; color: #D7DEE8; line-height: 1.54; }
+
+    /* Scroll Reveal */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.5s var(--ease), transform 0.5s var(--ease);
+    }
+    .reveal-item.is-visible { opacity: 1; transform: translateY(0); }
+
+    /* Refined Card & Stage Lift + Image Hover Zoom */
+    .panoramic-stage,
+    .nazeeh-table-stage,
+    .blueprint-stage,
+    .gallery-mat,
+    .binder-stage {
+      transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease), border-color 0.35s ease;
+    }
+
+    .panoramic-stage:hover,
+    .nazeeh-table-stage:hover,
+    .blueprint-stage:hover,
+    .gallery-mat:hover,
+    .binder-stage:hover {
+      transform: translateY(-3px);
+    }
+
+    .console-viewport img,
+    .panoramic-main-btn img,
+    .print-folio img,
+    .phone-screen-btn img,
+    .blueprint-main img,
+    .gallery-mat-frame img,
+    .binder-screen img {
+      transition: transform 0.65s var(--ease);
+    }
+
+    .console-viewport:hover img,
+    .panoramic-main-btn:hover img,
+    .print-folio:hover img,
+    .phone-screen-btn:hover img,
+    .blueprint-main:hover img,
+    .gallery-mat-frame:hover img,
+    .binder-screen:hover img {
+      transform: scale(1.035);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal-item { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .hero-stage-plane { transform: none !important; transition: none !important; }
+      .hero-inset-plane { animation: none !important; transform: none !important; }
+      .studio-shell { animation: none !important; }
+      * { transition-duration: 0.01ms !important; }
+    }
+
+    /* ==========================================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================================== */
+    @media (max-width: 1080px) {
+      .hero-grid,
+      .section-head-split,
+      .panoramic-grid-view,
+      .signal-lab,
+      .dossier-layout,
+      .proof-split,
+      .contact-split,
+      .studio-body {
+        grid-template-columns: 1fr;
+      }
+
+      .panoramic-rail {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+      }
+      .rail-thumb { grid-template-columns: 1fr; }
+
+      .editorial-spread,
+      .editorial-spread.flip {
+        grid-template-columns: 1fr;
+      }
+      .spread-copy,
+      .spread-stage,
+      .editorial-spread.flip .spread-stage,
+      .editorial-spread.flip .spread-copy {
+        grid-column: 1 / -1;
+        order: initial;
+      }
+
+      .hero-inset-plane,
+      .blueprint-overlay { display: none; }
+      .blueprint-main { width: 100%; }
+
+      .stages-grid { grid-template-columns: repeat(3, 1fr); }
+      .stage-item:nth-child(3n) { border-right: none; }
+      .stage-item { border-bottom: 1px solid var(--hairline-dark); }
+
+      .studio-sidebar {
+        border-left: none;
+        border-top: 1px solid var(--hairline-dark);
+        max-height: 220px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .primary-nav,
+      .header-right .btn-accent { display: none; }
+      .menu-toggle { display: inline-flex; }
+
+      .panoramic-header { grid-template-columns: 1fr; gap: 0.75rem; }
+      .panoramic-narrative-grid,
+      .panoramic-rail,
+      .staggered-folio,
+      .stages-grid,
+      .cv-row,
+      .form-pair,
+      .contract-table,
+      .nazeeh-composition {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-specs { grid-template-columns: 1fr 1fr; gap: 1rem 1.5rem; }
+      .folio-item,
+      .folio-item + .folio-item {
+        padding: 1.85rem 0;
+        border-left: none;
+      }
+      .folio-item + .folio-item { border-top: 1px solid var(--hairline-light); }
+
+      .stage-item { border-right: none; }
+      .case-dl-row { grid-template-columns: 1fr; gap: 0.25rem; }
+      .ev-tabs { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       01. MINIMAL EDITORIAL HEADER
+       ======================================================================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="#hero" class="wordmark">
+          <div class="wordmark-avatar">
+            <img src="assets/profile/fatima-portrait-hero.jpg" alt="Fatima Zahra L.">
+          </div>
+          <div class="wordmark-meta">
+            <strong>Fatima Zahra L.</strong>
+            <span><span class="dot-live" aria-hidden="true"></span>UI/UX Designer · Agadir (GMT+1)</span>
+          </div>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#work">Work</a>
+          <a href="#approach">Approach</a>
+          <a href="#credentials">Credentials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-right">
+          <a href="#contact" class="btn btn-accent" style="padding: 0.52rem 1.05rem; font-size: 0.79rem;">Start a Project</a>
+          <button type="button" class="menu-toggle" id="menuToggleBtn" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleDrawer()">☰</button>
+        </div>
+      </div>
+    </div>
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+      <a href="#work" onclick="toggleDrawer()">Work</a>
+      <a href="#approach" onclick="toggleDrawer()">Approach</a>
+      <a href="#credentials" onclick="toggleDrawer()">Credentials</a>
+      <a href="#contact" onclick="toggleDrawer()">Start a Project</a>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+
+    <!-- ======================================================================
+         02. HERO — FIRST-PRINCIPLES INTERFACE CRAFT
+         ====================================================================== -->
+    <section class="hero-band surface-dark" id="hero">
+      <canvas id="physicsFieldCanvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-wrap">
+        <div class="hero-grid">
+          <div>
+            <span class="mono-tag">01 · UI/UX Designer | SaaS &amp; Tech · $30.00/hr</span>
+
+            <h1 class="hero-h1">
+              Isolating <span class="serif-italic accent-ink">signal</span> inside complex software.
+            </h1>
+
+            <p class="hero-thesis">
+              Trained in <strong>Applied Physics &amp; Renewable Energy (BASc, Université Ibn Zohr)</strong>, I bring first-principles modeling to SaaS applications, data-heavy dashboards, and multi-state interfaces—turning technical noise into decisive clarity.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-accent">Explore Selected Work ↓</a>
+              <a href="#contact" class="btn btn-wire-dark">Start a Project →</a>
+            </div>
+
+            <div class="hero-specs">
+              <div>
+                <small>Core Practice</small>
+                <strong>SaaS · FinTech · B2B UI</strong>
+              </div>
+              <div>
+                <small>Client Record</small>
+                <strong>5.0 ★ Upwork (Verified)</strong>
+              </div>
+              <div>
+                <small>Languages</small>
+                <strong>EN · FR · AR</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dual-Plane Art-Directed Hero Stage -->
+          <div class="hero-stage-perspective" id="heroStageWrap">
+            <div class="hero-stage-plane" id="heroStagePlane">
+              <div class="browser-console">
+                <div class="console-chrome">
+                  <div class="chrome-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <span>CONCEPTUAL CASE STUDY · FINTECH RISK CONSOLE</span>
+                  <span id="heroStageCounter">01 / 09</span>
+                </div>
+
+                <button type="button" class="console-viewport" onclick="openCaseModal('fraud', heroActiveSlide, this)" aria-label="Inspect AI-Driven Fraud Detection Dashboard slides">
+                  <img id="heroPreviewImg" src="assets/projects/fraud_dashboard_p1.png" alt="AI-Driven Fraud Detection Dashboard interface preview">
+                </button>
+
+                <div class="console-bar">
+                  <div class="view-pills" role="group" aria-label="Switch hero dashboard screen">
+                    <button type="button" class="view-pill active" onclick="switchHeroView(0, '01 / 09', 'assets/projects/fraud_dashboard_p1.png', this)">01 Overview</button>
+                    <button type="button" class="view-pill" onclick="switchHeroView(2, '03 / 09', 'assets/projects/fraud_dashboard_p3.png', this)">03 ML Engine</button>
+                    <button type="button" class="view-pill" onclick="switchHeroView(3, '04 / 09', 'assets/projects/fraud_dashboard_p4.png', this)">04 Risk Queue</button>
+                    <button type="button" class="view-pill" onclick="switchHeroView(4, '05 / 09', 'assets/projects/fraud_dashboard_p5.png', this)">05 Biometrics</button>
+                  </div>
+                  <button type="button" class="inspect-link" onclick="openCaseModal('fraud', heroActiveSlide, this)">Inspect Full Deck ↗</button>
+                </div>
+              </div>
+
+              <!-- Secondary Overlapping Detail Plane (Desktop Depth Accent) -->
+              <div class="hero-inset-plane" aria-hidden="true">
+                <img src="assets/projects/fraud_dashboard_p4.png" alt="">
+                <div class="hero-inset-caption">
+                  <span>QUEUE DETAIL</span>
+                  <span>CONCEPTUAL UI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calibration Strip -->
+    <div class="calibration-strip">
+      <div class="container calibration-inner">
+        <span>SIGNAL VS. NOISE · FIRST-PRINCIPLES UI/UX</span>
+        <span>SAAS DASHBOARDS · BILINGUAL RTL/LTR · SYSTEM TOPOLOGY</span>
+        <span>AGADIR, MOROCCO (GMT+1) · $500–$2,500+ ENGAGEMENTS</span>
+      </div>
+    </div>
+
+    <!-- ======================================================================
+         03. CASE STUDIES — EXPRESSIVE EDITORIAL EXHIBITION
+         ====================================================================== -->
+    <section class="work-band" id="work">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="mono-tag">02 · Selected Work</span>
+            <h2 class="display-xl" style="margin-top: 0.6rem;">
+              Product Architecture &amp; <span class="serif-italic accent-ink">Client Deliverables</span>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Conceptual SaaS and system explorations are presented transparently alongside verified paid Upwork work. Select any stage to inspect full-resolution screens.
+          </p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button type="button" role="tab" aria-selected="true" class="filter-tab active" data-filter="all" onclick="filterWork('all', this)">All (6)</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="saas" onclick="filterWork('saas', this)">SaaS &amp; Systems (3)</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="exploration" onclick="filterWork('exploration', this)">Explorations (2)</button>
+            <button type="button" role="tab" aria-selected="false" class="filter-tab" data-filter="client" onclick="filterWork('client', this)">Paid Client Work (1)</button>
+          </div>
+          <span class="reg-mark">+ VERIFIED ARCHIVE · 2025–2026</span>
+        </div>
+
+        <!-- SHOWCASE 01: PANORAMIC OVERLAPPING EXHIBITION -->
+        <article class="panoramic-case work-item" data-cat="saas">
+          <div class="panoramic-header">
+            <span class="ghost-numeral">01</span>
+            <div>
+              <div class="case-kicker">Conceptual SaaS Case Study · FinTech Risk &amp; Triage UI</div>
+              <h3 class="case-title" style="margin-bottom: 0;">AI-Driven Fraud Detection Dashboard</h3>
+            </div>
+            <button type="button" class="btn btn-accent" style="padding: 0.65rem 1.15rem; font-size: 0.8rem;" onclick="openCaseModal('fraud', activeFraudIdx, this)">Inspect 9 Slides →</button>
+          </div>
+
+          <div class="panoramic-stage">
+            <div class="panoramic-stage-top">
+              <span>CONSOLE VIEWPORT · FIGMA SYSTEM EXPLORATION</span>
+              <span>CONCEPTUAL DECK FIGURES — NOT PRODUCTION BENCHMARKS</span>
+            </div>
+
+            <div class="panoramic-grid-view">
+              <button type="button" class="panoramic-main-btn" onclick="openCaseModal('fraud', activeFraudIdx, this)" aria-label="Inspect AI-Driven Fraud Detection Dashboard main view">
+                <img id="fraudMainImg" src="assets/projects/fraud_dashboard_p1.png" alt="AI-Driven Fraud Detection Dashboard main UI view">
+              </button>
+
+              <div class="panoramic-rail" role="group" aria-label="Switch Fraud Dashboard screen">
+                <button type="button" class="rail-thumb active" onclick="switchFraud(0, 'assets/projects/fraud_dashboard_p1.png', this)">
+                  <img src="assets/projects/fraud_dashboard_p1.png" alt="" loading="lazy">
+                  <span>01 · Cover Identity</span>
+                </button>
+                <button type="button" class="rail-thumb" onclick="switchFraud(2, 'assets/projects/fraud_dashboard_p3.png', this)">
+                  <img src="assets/projects/fraud_dashboard_p3.png" alt="" loading="lazy">
+                  <span>03 · ML Architecture</span>
+                </button>
+                <button type="button" class="rail-thumb" onclick="switchFraud(3, 'assets/projects/fraud_dashboard_p4.png', this)">
+                  <img src="assets/projects/fraud_dashboard_p4.png" alt="" loading="lazy">
+                  <span>04 · Live Risk Queue</span>
+                </button>
+                <button type="button" class="rail-thumb" onclick="switchFraud(4, 'assets/projects/fraud_dashboard_p5.png', this)">
+                  <img src="assets/projects/fraud_dashboard_p5.png" alt="" loading="lazy">
+                  <span>05 · Behavioral Signals</span>
+                </button>
+                <button type="button" class="rail-thumb" onclick="switchFraud(8, 'assets/projects/fraud_dashboard_p9.png', this)">
+                  <img src="assets/projects/fraud_dashboard_p9.png" alt="" loading="lazy">
+                  <span>09 · Summary Telemetry</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="panoramic-narrative-grid">
+            <div class="narrative-col">
+              <small>Context &amp; Challenge</small>
+              <p>Fraud alert logs, behavioral fingerprints, and risk scores frequently live across separate tabs, slowing urgent compliance triage.</p>
+            </div>
+            <div class="narrative-col">
+              <small>Design &amp; System Decision</small>
+              <p>Unified semantic three-tier severity tags, tabular monospace amounts, and inline approve/review/block states in one console.</p>
+            </div>
+            <div class="narrative-col">
+              <small>Client / Decision Value</small>
+              <p>Compresses horizontal eye travel so risk analysts isolate high-severity anomalies and take action with less context switching.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- SHOWCASE 02: NAZEEH DUAL PRINT + MOBILE DEVICE STAGE -->
+        <article class="editorial-spread work-item" data-cat="saas">
+          <div class="spread-copy">
+            <div class="case-kicker">02 / Conceptual Bilingual Experience · Arabic RTL &amp; English LTR</div>
+            <h3 class="case-title">NAZEEH Fraud Awareness App &amp; Guide</h3>
+            <p class="case-desc">
+              A conceptual bilingual banking fraud-awareness publication and interactive interface anchored to Saudi Central Bank (SAMA) Framework M/79 depositor safety guidance.
+            </p>
+
+            <dl class="case-dl">
+              <div class="case-dl-row">
+                <dt>Context &amp; Challenge</dt>
+                <dd>Regulatory policies feel abstract to everyday depositors when targeted live by SMS phishing or executive spoofing.</dd>
+              </div>
+              <div class="case-dl-row">
+                <dt>System Decision</dt>
+                <dd>Designed visual red-flag scenario cards with mirrored Arabic RTL and English LTR typographic parity.</dd>
+              </div>
+              <div class="case-dl-row">
+                <dt>Decision Value</dt>
+                <dd>Translates legal banking frameworks into fast visual cues non-technical depositors recognize before authorizing transfers.</dd>
+              </div>
+            </dl>
+
+            <p class="case-note">Conceptual bilingual design exploration anchored to SAMA Framework M/79 standards.</p>
+
+            <div class="case-foot">
+              <span class="case-meta-mono">Figma · HTML/CSS · 6 Screens</span>
+              <button type="button" class="case-link-btn" onclick="openCaseModal('nazeeh', activeNazeehIdx, this)">Inspect 6 Pages →</button>
+            </div>
+          </div>
+
+          <div class="spread-stage">
+            <div class="nazeeh-table-stage">
+              <div class="nazeeh-composition">
+                <button type="button" class="print-folio" onclick="openCaseModal('nazeeh', 0, this)" aria-label="Inspect NAZEEH publication cover">
+                  <img src="assets/projects/nazeeh_brochure_p1.png" alt="NAZEEH Bilingual Anti-Fraud publication cover">
+                </button>
+                <div class="phone-chassis">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <button type="button" class="phone-screen-btn" onclick="openCaseModal('nazeeh', activeNazeehIdx, this)" aria-label="Inspect active NAZEEH scenario page">
+                    <img id="nazeehPhoneImg" src="assets/projects/nazeeh_brochure_p4.png" alt="NAZEEH bilingual scenario mobile screen">
+                  </button>
+                </div>
+              </div>
+
+              <div class="stage-switcher-bar">
+                <div class="mini-pills" role="group" aria-label="Switch NAZEEH mobile screen scenario">
+                  <button type="button" class="mini-pill active" onclick="switchNazeeh(1, 'assets/projects/nazeeh_brochure_p4.png', this)">Smishing</button>
+                  <button type="button" class="mini-pill" onclick="switchNazeeh(2, 'assets/projects/nazeeh_brochure_p5.png', this)">BEC / CEO</button>
+                  <button type="button" class="mini-pill" onclick="switchNazeeh(3, 'assets/projects/nazeeh_brochure_p6.png', this)">IBAN Check</button>
+                  <button type="button" class="mini-pill" onclick="switchNazeeh(5, 'assets/projects/nazeeh_brochure_p8.png', this)">10 Safeguards</button>
+                </div>
+                <span class="reg-mark">RTL / LTR DUAL STAGE</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SHOWCASE 03: ZERO-TRUST AI CLOUD WORKFLOW & TOPOLOGY -->
+        <article class="editorial-spread flip work-item" data-cat="saas">
+          <div class="spread-copy">
+            <div class="case-kicker">03 / Conceptual Enterprise Security · System Topology</div>
+            <h3 class="case-title">Zero-Trust AI Cloud Workflow &amp; Topology</h3>
+            <p class="case-desc">
+              A conceptual enterprise security presentation and system-flow visualization mapping continuous verification across identities, endpoints, applications, and AI resources.
+            </p>
+
+            <dl class="case-dl">
+              <div class="case-dl-row">
+                <dt>Context &amp; Challenge</dt>
+                <dd>Multi-hop zero-trust authorization checks remain abstract when communicated solely through text specifications.</dd>
+              </div>
+              <div class="case-dl-row">
+                <dt>System Decision</dt>
+                <dd>Constructed directional node-to-resource topology schematics isolating perimeter risks from continuous trust verification.</dd>
+              </div>
+              <div class="case-dl-row">
+                <dt>Decision Value</dt>
+                <dd>Accelerates alignment between security product leads, CISOs, and technical buyers during architecture reviews.</dd>
+              </div>
+            </dl>
+
+            <p class="case-note">Conceptual exploration — containment and verification figures inside the deck are illustrative, not production benchmarks.</p>
+
+            <div class="case-foot">
+              <span class="case-meta-mono">Figma · Illustrator · 6 Slides</span>
+              <button type="button" class="case-link-btn" onclick="openCaseModal('cyber', 0, this)">Inspect 6 Slides →</button>
+            </div>
+          </div>
+
+          <div class="spread-stage">
+            <div class="blueprint-stage">
+              <button type="button" class="blueprint-main" onclick="openCaseModal('cyber', 0, this)" aria-label="Inspect Zero-Trust AI Cloud Security cover">
+                <img src="assets/projects/cybersec_zerotrust_p1.png" alt="Zero-Trust AI Cloud Infrastructure cover">
+              </button>
+              <button type="button" class="blueprint-overlay" onclick="openCaseModal('cyber', 3, this)" aria-label="Inspect Zero-Trust topology diagram">
+                <img src="assets/projects/cybersec_zerotrust_p4.png" alt="Zero-Trust node-to-resource verification topology" loading="lazy">
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- SHOWCASE 04: PAID CLIENT DELIVERABLE (LEADERSHIP PATH) -->
+        <article class="editorial-spread is-paid work-item" data-cat="client">
+          <div class="spread-copy">
+            <div class="case-kicker verified">04 / Verified Paid Client Work · Fixed $52.50 · Aug 18–21, 2026 · 5.0 / 5.0</div>
+            <h3 class="case-title">Leadership Path — Instructional Infographic</h3>
+            <p class="case-desc">
+              Commissioned corporate training deliverable illustrating how individual contributors build people and systems capabilities when stepping into front-line leadership.
+            </p>
+
+            <dl class="case-dl">
+              <div class="case-dl-row">
+                <dt>Context &amp; Challenge</dt>
+                <dd>My initial minimal concept lacked enough representational storytelling for the client's leadership workshop.</dd>
+              </div>
+              <div class="case-dl-row">
+                <dt>System Decision</dt>
+                <dd>Accepted direct client feedback and iterated into a representational road-and-bridge progression graphic.</dd>
+              </div>
+              <div class="case-dl-row">
+                <dt>Client / Outcome</dt>
+                <dd>Delivered a workshop-ready visual that earned a verified 5.0 / 5.0 Upwork client review for responsiveness and range.</dd>
+              </div>
+            </dl>
+
+            <div class="case-foot">
+              <span class="case-meta-mono">Paid Upwork Deliverable · 1.1 MB Original</span>
+              <button type="button" class="case-link-btn" style="color: var(--emerald);" onclick="openCaseModal('leadership', 0, this)">Inspect Full Deliverable →</button>
+            </div>
+          </div>
+
+          <div class="spread-stage">
+            <div class="gallery-mat">
+              <button type="button" class="gallery-mat-frame" onclick="openCaseModal('leadership', 0, this)" aria-label="Inspect Leadership Path delivered graphic">
+                <img src="assets/projects/leadership_skills_gap.jpg" alt="Delivered Leadership Skills Gap instructional infographic">
+              </button>
+              <div style="display: flex; justify-content: space-between; align-items: center; padding-top: 0.7rem; font-family: var(--font-mono); font-size: 0.63rem; color: var(--ink-slate);">
+                <span>VERIFIED CLIENT DELIVERABLE · AUG 2026</span>
+                <span style="color: var(--emerald); font-weight: 600;">★ 5.0 / 5.0 UPWORK REVIEW</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SHOWCASES 05 & 06: STAGGERED INDEPENDENT EXPLORATIONS -->
+        <div class="explorations-section" data-group="exploration">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem;">
+            <span class="mono-tag">Independent Design Explorations · Scientific &amp; CleanTech Visual Systems</span>
+            <span class="case-meta-mono">Non-client exploratory decks · Conceptual figures only</span>
+          </div>
+
+          <div class="staggered-folio">
+            <article class="folio-item work-item" data-cat="exploration">
+              <div>
+                <div class="binder-stage">
+                  <button type="button" class="binder-screen" onclick="openCaseModal('crispr', activeCrisprIdx, this)" aria-label="Inspect CRISPR-Cas9 Gene Editing Deck exploration">
+                    <img id="crisprPreviewImg" src="assets/projects/crispr_biotech_p1.png" alt="CRISPR-Cas9 Gene Editing Deck exploration" loading="lazy">
+                  </button>
+                  <div class="binder-bar">
+                    <div class="mini-pills" role="group" aria-label="Switch CRISPR slide">
+                      <button type="button" class="mini-pill active" style="background: rgba(59,130,246,0.18); color: #F8FAFC; border-color: rgba(59,130,246,0.45);" onclick="switchBinder('crisprPreviewImg', 'crispr', 0, 'assets/projects/crispr_biotech_p1.png', this)">01 Cover</button>
+                      <button type="button" class="mini-pill" style="background: rgba(255,255,255,0.04); color: #94A3B8; border-color: rgba(255,255,255,0.14);" onclick="switchBinder('crisprPreviewImg', 'crispr', 1, 'assets/projects/crispr_biotech_p3.png', this)">03 Mechanism</button>
+                      <button type="button" class="mini-pill" style="background: rgba(255,255,255,0.04); color: #94A3B8; border-color: rgba(255,255,255,0.14);" onclick="switchBinder('crisprPreviewImg', 'crispr', 5, 'assets/projects/crispr_biotech_p9.png', this)">09 Matrix</button>
+                    </div>
+                    <span>7 SLIDES</span>
+                  </div>
+                </div>
+
+                <div class="case-kicker" style="margin-top: 1.25rem;">05 / Independent Exploration · Biotech Presentation</div>
+                <h3 class="case-title" style="font-size: 1.5rem;">CRISPR-Cas9 Gene Editing Deck</h3>
+                <p class="case-desc" style="margin-bottom: 1rem;">
+                  Exploration pairing editorial serif hierarchy with 3-step molecular diagrams (Guide RNA → Cas9 Cut → Cell Repair) so non-specialist reviewers parse biotech sequences without prose overload.
+                </p>
+                <p class="case-note">Independent exploration — pipeline, specificity, and market figures are conceptual deck placeholders, not clinical results.</p>
+              </div>
+              <div class="case-foot">
+                <span class="case-meta-mono">Figma · Visual Storytelling</span>
+                <button type="button" class="case-link-btn" onclick="openCaseModal('crispr', activeCrisprIdx, this)">Inspect 7 Slides →</button>
+              </div>
+            </article>
+
+            <article class="folio-item work-item" data-cat="exploration">
+              <div>
+                <div class="binder-stage">
+                  <button type="button" class="binder-screen" onclick="openCaseModal('solar', activeSolarIdx, this)" aria-label="Inspect Solar Energy Efficiency Report 2025 exploration">
+                    <img id="solarPreviewImg" src="assets/projects/solar_energy_p1.png" alt="Solar Energy Efficiency Report 2025 exploration" loading="lazy">
+                  </button>
+                  <div class="binder-bar">
+                    <div class="mini-pills" role="group" aria-label="Switch Solar report slide">
+                      <button type="button" class="mini-pill active" style="background: rgba(59,130,246,0.18); color: #F8FAFC; border-color: rgba(59,130,246,0.45);" onclick="switchBinder('solarPreviewImg', 'solar', 0, 'assets/projects/solar_energy_p1.png', this)">01 Cover</button>
+                      <button type="button" class="mini-pill" style="background: rgba(255,255,255,0.04); color: #94A3B8; border-color: rgba(255,255,255,0.14);" onclick="switchBinder('solarPreviewImg', 'solar', 2, 'assets/projects/solar_energy_p3.png', this)">03 Cell Tech</button>
+                      <button type="button" class="mini-pill" style="background: rgba(255,255,255,0.04); color: #94A3B8; border-color: rgba(255,255,255,0.14);" onclick="switchBinder('solarPreviewImg', 'solar', 4, 'assets/projects/solar_energy_p6.png', this)">06 Noor Midelt</button>
+                    </div>
+                    <span>7 SLIDES</span>
+                  </div>
+                </div>
+
+                <div class="case-kicker" style="margin-top: 1.25rem;">06 / Independent Exploration · CleanTech Data Viz</div>
+                <h3 class="case-title" style="font-size: 1.5rem;">Solar Energy Efficiency Report 2025</h3>
+                <p class="case-desc" style="margin-bottom: 1rem;">
+                  Exploration organizing photovoltaic cell benchmarks and Morocco's Noor Midelt hybrid CSP+PV context into modular KPI modules for rapid multi-variable comparison.
+                </p>
+                <p class="case-note">Independent exploration — capacity and efficiency figures are conceptual synthesis figures, not guaranteed plant output.</p>
+              </div>
+              <div class="case-foot">
+                <span class="case-meta-mono">Figma · Data Hierarchy</span>
+                <button type="button" class="case-link-btn" onclick="openCaseModal('solar', activeSolarIdx, this)">Inspect 7 Slides →</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         04. APPROACH — SIGNAL VS. NOISE INTERACTIVE LABORATORY
+         ====================================================================== -->
+    <section class="approach-band surface-dark" id="approach">
+      <div class="container">
+        <div class="section-head-split" style="border-bottom-color: var(--hairline-dark);">
+          <div>
+            <span class="mono-tag">03 · Approach</span>
+            <h2 class="display-xl" style="color: #FFFFFF; margin-top: 0.6rem;">
+              First-Principles <span class="serif-italic accent-ink">Signal Clarity</span>
+            </h2>
+          </div>
+          <p class="section-lead" style="color: var(--ink-light-muted);">
+            Physics teaches you to strip away peripheral noise until the governing structure becomes unmistakable. Every SaaS engagement progresses through five disciplined stages.
+          </p>
+        </div>
+
+        <div class="stages-grid" role="tablist" aria-label="Five-stage design methodology">
+          <button type="button" class="stage-item active" onclick="selectStage(this)">
+            <span class="stage-code">01 / DISCOVER</span>
+            <h3>System Constraints</h3>
+            <p>Clarify business objectives, edge cases, and technical boundaries before designing screens.</p>
+          </button>
+          <button type="button" class="stage-item" onclick="selectStage(this)">
+            <span class="stage-code">02 / AUDIT</span>
+            <h3>Signal vs. Noise</h3>
+            <p>Isolate high-friction bottlenecks, redundant labels, and visual clutter in dense UIs.</p>
+          </button>
+          <button type="button" class="stage-item" onclick="selectStage(this)">
+            <span class="stage-code">03 / STRUCTURE</span>
+            <h3>Flows &amp; Hierarchy</h3>
+            <p>Map information architecture, state transitions, and crisp tabular priorities.</p>
+          </button>
+          <button type="button" class="stage-item" onclick="selectStage(this)">
+            <span class="stage-code">04 / INTERFACE</span>
+            <h3>UI &amp; Prototypes</h3>
+            <p>Build high-contrast Figma systems and interactive prototypes tailored to real workflows.</p>
+          </button>
+          <button type="button" class="stage-item" onclick="selectStage(this)">
+            <span class="stage-code">05 / HANDOFF</span>
+            <h3>Iterate &amp; Ship</h3>
+            <p>Refine directly from stakeholder feedback and deliver clean, build-ready specs.</p>
+          </button>
+        </div>
+
+        <div class="signal-lab">
+          <div>
+            <span class="mono-tag">Signal Calibration Bench</span>
+            <h3 style="font-family: var(--font-display); font-size: 1.55rem; font-weight: 700; color: #FFFFFF; margin: 0.55rem 0 0.7rem; letter-spacing: -0.025em;">
+              Inspecting Structure vs. Cognitive Friction
+            </h3>
+            <p style="font-size: 0.92rem; color: var(--ink-light-muted); line-height: 1.64;">
+              Toggle between unstructured noise and structured UI hierarchy to observe how row prioritization, tabular numeric alignment, and restrained color encoding guide immediate scanning.
+            </p>
+            <div class="signal-switch" role="group" aria-label="Toggle signal calibration state">
+              <button type="button" class="signal-btn" id="btnNoise" onclick="setSignalMode('noise')">Unstructured Noise</button>
+              <button type="button" class="signal-btn active clean" id="btnSignal" onclick="setSignalMode('signal')">Structured Signal</button>
+            </div>
+            <p id="signalReadout" style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent-cyan); margin-top: 0.95rem;">
+              ✓ Sorted by severity · Tabular currency aligned · Critical actions isolated.
+            </p>
+          </div>
+
+          <div class="signal-console" id="signalConsole">
+            <div class="signal-console-top">
+              <span>RISK QUEUE CALIBRATION (CONCEPTUAL DEMO)</span>
+              <span id="signalStatusPill" style="color: var(--accent-cyan);">SIGNAL LOCKED</span>
+            </div>
+            <div class="signal-table-head">
+              <span>Event ID</span>
+              <span>Volume</span>
+              <span>Score</span>
+              <span>Action</span>
+            </div>
+            <div id="signalRowsWrap">
+              <div class="signal-row">
+                <strong style="color: #FFFFFF;">TXN-9C0D2B</strong>
+                <span>$12,800.00</span>
+                <span style="color: #FCA5A5;">High (0.94)</span>
+                <span style="color: #FCA5A5;">Blocked</span>
+              </div>
+              <div class="signal-row">
+                <strong style="color: #FFFFFF;">TXN-4D8G3H</strong>
+                <span>$7,230.00</span>
+                <span style="color: #FCA5A5;">High (0.88)</span>
+                <span style="color: #FCA5A5;">Blocked</span>
+              </div>
+              <div class="signal-row">
+                <strong style="color: #FFFFFF;">TXN-3B7D9E</strong>
+                <span>$1,249.00</span>
+                <span style="color: var(--accent-cyan);">Low (0.08)</span>
+                <span style="color: var(--accent-cyan);">Approved</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         05. CREDENTIALS, EXPERIENCE & VERIFIED UPWORK PROOF
+         ====================================================================== -->
+    <section class="credentials-band" id="credentials">
+      <div class="container">
+        <div class="dossier-layout">
+          <div>
+            <div class="portrait-mat">
+              <div class="portrait-frame">
+                <img src="assets/profile/fatima-portrait-hero.jpg" alt="Portrait of Fatima Zahra L., UI/UX Designer based in Agadir, Morocco">
+              </div>
+              <div class="portrait-foot">
+                <div>
+                  <strong>Fatima Zahra L.</strong>
+                  <span style="display: block;">Agadir, Morocco (GMT+1)</span>
+                </div>
+                <span style="color: var(--emerald); font-weight: 600;">$30.00 / hr</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <span class="mono-tag">04 · Credentials &amp; Background</span>
+            <h2 class="display-xl" style="margin-top: 0.6rem;">
+              Analytical Rigor &amp; <span class="serif-italic accent-ink">Verified History</span>
+            </h2>
+
+            <div class="cv-ledger">
+              <div class="cv-row">
+                <div class="cv-key">Experience</div>
+                <div class="cv-list">
+                  <div>
+                    <div class="cv-head-line">
+                      <strong>Scientific Visual Systems Architect · FZ Strategic Visuals</strong>
+                      <span>Jan 2024 – Present</span>
+                    </div>
+                    <p class="cv-note">Structuring conceptual SaaS interfaces, product architectures, and complex visual workflows.</p>
+                  </div>
+                  <div>
+                    <div class="cv-head-line">
+                      <strong>Freelance Scientific Illustrator · FZ Strategic Visuals</strong>
+                      <span>Oct 2021 – Dec 2023</span>
+                    </div>
+                    <p class="cv-note">Translating technical and scientific systems into disciplined diagrams and instructional visuals.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cv-row">
+                <div class="cv-key">Education</div>
+                <div class="cv-list">
+                  <div>
+                    <div class="cv-head-line">
+                      <strong>BASc in Applied Physics &amp; Renewable Energy</strong>
+                      <span>2016 – 2021</span>
+                    </div>
+                    <p class="cv-note">Université Ibn Zohr · Quantitative modeling, signal analysis, and systems architecture.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cv-row">
+                <div class="cv-key">Certifications</div>
+                <div class="cv-list">
+                  <div class="cv-head-line">
+                    <strong>The Cybersecurity Threat Landscape</strong>
+                    <span>LinkedIn Learning · Sept 2026</span>
+                  </div>
+                  <div class="cv-head-line">
+                    <strong>AI Fluency Framework</strong>
+                    <span>Anthropic · April 2026</span>
+                  </div>
+                  <div class="cv-head-line">
+                    <strong>Infographic Design Theory</strong>
+                    <span>LinkedIn Learning · April 2026</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cv-row">
+                <div class="cv-key">Languages</div>
+                <div class="cv-list">
+                  <div class="cv-head-line">
+                    <strong>English (Fluent) · French (Fluent) · Arabic (Native / Bilingual)</strong>
+                    <span>Remote Worldwide</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Verified Upwork Review & Proof -->
+        <div class="proof-split" id="proof">
+          <div>
+            <div class="proof-badge">★★★★★ · 5.0 / 5.0 FROM 1 COMPLETED UPWORK CONTRACT</div>
+            <blockquote class="proof-quote">
+              "Fatima was extremely responsive and open to feedback and direction. She came up with a concept that was too minimal for what I needed, but accepted my feedback and provided a great visual for me in the end. She also showed she can do a wide range of graphic work from informational content to conceptual to representative. Fatima is clearly skilled and committed to her clients' success."
+            </blockquote>
+
+            <div class="contract-table">
+              <div class="contract-cell">
+                <small>Contract</small>
+                <strong>Graphic Design for Leadership Path</strong>
+              </div>
+              <div class="contract-cell">
+                <small>Dates &amp; Terms</small>
+                <strong>Aug 18–21, 2026 · Fixed $52.50</strong>
+              </div>
+              <div class="contract-cell">
+                <small>Scope</small>
+                <strong>Training Materials · Presentations</strong>
+              </div>
+              <div class="contract-cell">
+                <small>Client Insights</small>
+                <strong>Accountable · Collaborative · Quality</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="proof-console">
+            <div class="ev-tabs" role="tablist" aria-label="Switch Upwork verification document">
+              <button type="button" role="tab" aria-selected="true" class="ev-tab active" onclick="switchEvidence(0, this)">01 · Delivered Graphic</button>
+              <button type="button" role="tab" aria-selected="false" class="ev-tab" onclick="switchEvidence(1, this)">02 · Upwork Profile</button>
+              <button type="button" role="tab" aria-selected="false" class="ev-tab" onclick="switchEvidence(2, this)">03 · 5.0★ Feedback Shot</button>
+              <button type="button" role="tab" aria-selected="false" class="ev-tab" onclick="switchEvidence(3, this)">04 · Certifications</button>
+            </div>
+            <button type="button" class="ev-frame" onclick="openCaseModal('evidence', activeEvIdx, this)" aria-label="Inspect selected verification image at full resolution">
+              <img id="evImg" src="assets/projects/leadership_skills_gap.jpg" alt="Leadership Path delivered client graphic" loading="lazy">
+            </button>
+            <div class="ev-foot">
+              <span id="evCaption">Delivered Graphic (1.1 MB Original)</span>
+              <button type="button" style="color: var(--emerald-on-dark); font-family: inherit; font-size: inherit;" onclick="openCaseModal('evidence', activeEvIdx, this)">Open Full Size ↗</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         06. HIGH-INTENT PROJECT INQUIRY (UPWORK-FIRST — NO EMAIL EXPOSURE)
+         ====================================================================== -->
+    <section class="contact-band surface-dark" id="contact">
+      <div class="container">
+        <div class="contact-split">
+          <div>
+            <span class="mono-tag">05 · Start a Project</span>
+            <h2 class="display-xl" style="color: #FFFFFF; margin-top: 0.6rem;">
+              Let's bring <span class="serif-italic accent-ink">structural clarity</span> to your product.
+            </h2>
+            <p class="section-lead" style="color: var(--ink-light-muted); margin-top: 1.1rem;">
+              Available on Upwork for focused <strong style="color: #FFFFFF;">$500–$950 UI/UX sprints</strong>, <strong style="color: #FFFFFF;">$1,000–$2,500+ product &amp; dashboard engagements</strong>, and <strong style="color: #FFFFFF;">$30.00/hr</strong> collaborative design support.
+            </p>
+
+            <div class="contact-ledger">
+              <div class="contact-line">
+                <span>Upwork Profile</span>
+                <div><a id="upworkProfileLink" href="https://www.upwork.com/freelancers/~01ed89cf28904d3044" target="_blank" rel="noopener noreferrer">View Official Upwork Profile ↗</a></div>
+              </div>
+              <div class="contact-line">
+                <span>Engagement</span>
+                <strong>Sprints ($500–$950) · Product UI ($1,000–$2,500+) · $30.00/hr</strong>
+              </div>
+              <div class="contact-line">
+                <span>Contract Flow</span>
+                <strong>Direct Upwork Milestones &amp; Escrow Protection</strong>
+              </div>
+              <div class="contact-line">
+                <span>Location</span>
+                <strong>Agadir, Morocco (GMT+1) · Remote Worldwide</strong>
+              </div>
+            </div>
+          </div>
+
+          <form class="inquiry-box" id="inquiryForm" onsubmit="handleBriefSubmit(event)">
+            <div class="form-pair">
+              <div class="field">
+                <label for="cName">Your Name</label>
+                <input id="cName" type="text" placeholder="Jordan Lee" required>
+              </div>
+              <div class="field">
+                <label for="cCompany">Company / Role</label>
+                <input id="cCompany" type="text" placeholder="Founder · Acme SaaS">
+              </div>
+            </div>
+
+            <div class="form-pair">
+              <div class="field">
+                <label for="cNeed">Primary Scope</label>
+                <select id="cNeed">
+                  <option value="SaaS & Web Application UI/UX">SaaS &amp; Web Application UI/UX</option>
+                  <option value="Dashboard & Data-Heavy Interface">Dashboard &amp; Data-Heavy Interface</option>
+                  <option value="UX Audit & User Flows">UX Audit &amp; User Flows</option>
+                  <option value="Design System & Interactive Prototype">Design System &amp; Interactive Prototype</option>
+                  <option value="Technical Deck / Infographic">Technical Deck / Infographic</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="cBudget">Estimated Investment</label>
+                <select id="cBudget">
+                  <option value="UI/UX Sprint ($500 – $950)">UI/UX Sprint ($500 – $950)</option>
+                  <option value="Product / Dashboard UI ($1,000 – $2,500)" selected>Product / Dashboard UI ($1,000 – $2,500)</option>
+                  <option value="Full System / Multi-Screen ($2,500+)">Full System / Multi-Screen ($2,500+)</option>
+                  <option value="Hourly Collaboration ($30.00/hr)">Hourly Collaboration ($30.00/hr)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="cBrief">Product Context &amp; Goals</label>
+              <textarea id="cBrief" rows="3" placeholder="Briefly describe your product, core workflows, and ideal timeline..." required></textarea>
+            </div>
+
+            <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+              <button type="submit" class="btn btn-accent">Copy Project Brief for Upwork →</button>
+              <a id="upworkCtaLink" href="https://www.upwork.com/freelancers/~01ed89cf28904d3044" target="_blank" rel="noopener noreferrer" class="btn btn-wire-dark">Invite on Upwork ↗</a>
+            </div>
+            <p style="font-family: var(--font-mono); font-size: 0.66rem; color: var(--ink-light-muted); margin-top: 0.85rem;">
+              Formats your project brief cleanly so you can paste it directly into an Upwork invitation or message.
+            </p>
+            <p id="formStatus" role="status" aria-live="polite" style="font-family: var(--font-mono); font-size: 0.71rem; color: var(--accent-cyan); margin-top: 0.5rem; min-height: 1.2em;"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span>© 2026 Fatima Zahra L. · UI/UX Designer | SaaS &amp; Tech</span>
+        <span>Agadir, Morocco (GMT+1) · Authentic portfolio &amp; verified deliverables only.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       ACCESSIBLE CASE STUDY MODAL (FOCUS-TRAPPED)
+       ======================================================================== -->
+  <div class="studio-modal" id="studioModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle" onclick="closeCaseModal()">
+    <div class="studio-shell" onclick="event.stopPropagation()">
+      <div class="studio-topbar">
+        <strong id="modalTitle" style="font-family: var(--font-display); font-size: 0.96rem;">Case Study</strong>
+        <div style="display: flex; align-items: center; gap: 0.55rem;">
+          <button type="button" class="studio-nav-btn" onclick="stepSlide(-1)">← Prev</button>
+          <span id="modalCounter" style="font-family: var(--font-mono); font-size: 0.72rem; color: #CBD5E1;">01 / 01</span>
+          <button type="button" class="studio-nav-btn" onclick="stepSlide(1)">Next →</button>
+          <button type="button" class="studio-close" id="modalCloseBtn" onclick="closeCaseModal()" aria-label="Close case study viewer">✕</button>
+        </div>
+      </div>
+
+      <div class="studio-body">
+        <div class="studio-stage">
+          <div class="studio-viewport">
+            <img id="modalImg" src="assets/projects/fraud_dashboard_p1.png" alt="Case study screen preview">
+          </div>
+          <div class="studio-strip" id="modalStrip"></div>
+        </div>
+        <aside class="studio-sidebar">
+          <div><small>Category &amp; Role</small><p id="mCat"></p></div>
+          <div><small>Context &amp; Challenge</small><p id="mProb"></p></div>
+          <div><small>Design &amp; System Decision</small><p id="mSol"></p></div>
+          <div><small>Client / Decision Value</small><p id="mValue"></p></div>
+          <div><small>Deliverables &amp; Scope Note</small><p id="mTools"></p></div>
+          <div style="background: rgba(37, 99, 235, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); padding: 0.85rem; border-radius: 5px;">
+            <small style="color: #93C5FD;">Current Slide Notes</small>
+            <p id="mNote"></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. UPWORK PROFILE CONFIGURATION
+    // =========================================================================
+    const CONTACT_CONFIG = {
+      upworkUrl: 'https://www.upwork.com/freelancers/~01ed89cf28904d3044'
+    };
+
+    (function hydrateContactConfig() {
+      const upworkLink = document.getElementById('upworkProfileLink');
+      const upworkCta = document.getElementById('upworkCtaLink');
+      if (CONTACT_CONFIG.upworkUrl) {
+        [upworkLink, upworkCta].forEach((el, i) => {
+          if (!el) return;
+          el.href = CONTACT_CONFIG.upworkUrl;
+          el.target = '_blank';
+          el.rel = 'noopener noreferrer';
+          el.textContent = i === 0 ? 'View Official Upwork Profile ↗' : 'Invite on Upwork ↗';
+        });
+      }
+    })();
+
+    // =========================================================================
+    // 2. CASE STUDY ARCHIVE (EXACT VERIFIED ASSET PATHS)
+    // =========================================================================
+    const CASES = {
+      fraud: {
+        title: 'AI-Driven Fraud Detection Dashboard (Conceptual Case Study)',
+        cat: 'Conceptual FinTech SaaS · Role: UI/UX Concept & Information Architecture',
+        prob: 'Alert logs, behavioral signals, and risk scores frequently live across separate tabs during urgent triage.',
+        sol: 'Unified semantic three-tier severity tags, tabular monospace amounts, and inline escalation states in one console.',
+        value: 'Reduces eye travel and context switching so risk teams scan severity and act with clarity.',
+        tools: 'Figma · 9 screens. Numeric metrics in slides are conceptual deck figures, not production benchmarks.',
+        slides: [
+          { src: 'assets/projects/fraud_dashboard_p1.png', note: 'Screen 01 (Cover): Conceptual anomaly detection platform identity.' },
+          { src: 'assets/projects/fraud_dashboard_p2.png', note: 'Screen 02 (Problem): Contrasting legacy alert noise with unified triage.' },
+          { src: 'assets/projects/fraud_dashboard_p3.png', note: 'Screen 03 (Architecture): Conceptual multi-layer scoring pipeline.' },
+          { src: 'assets/projects/fraud_dashboard_p4.png', note: 'Screen 04 (Risk Queue): Semantic Low, Medium, and High severity rows.' },
+          { src: 'assets/projects/fraud_dashboard_p5.png', note: 'Screen 05 (Biometrics): Behavioral signals arranged cleanly without visual clutter.' },
+          { src: 'assets/projects/fraud_dashboard_p6.png', note: 'Screen 06 (Escalation): Auto-approve, review, and block states.' },
+          { src: 'assets/projects/fraud_dashboard_p7.png', note: 'Screen 07 (Governance): Role permissions and audit trail hierarchy.' },
+          { src: 'assets/projects/fraud_dashboard_p8.png', note: 'Screen 08 (Integrations): Payment rail and webhook conceptual topology.' },
+          { src: 'assets/projects/fraud_dashboard_p9.png', note: 'Screen 09 (Telemetry): Summary layout (conceptual deck metrics).' }
+        ]
+      },
+      nazeeh: {
+        title: 'NAZEEH Fraud Awareness App & Guide (Conceptual)',
+        cat: 'Conceptual Bilingual Web & Print UI · Role: Arabic RTL & English LTR Typography',
+        prob: 'Regulatory banking guidance feels abstract to depositors during live social engineering attempts.',
+        sol: 'Built visual red-flag scenario cards with balanced Arabic RTL / English LTR hierarchy anchored to SAMA Framework M/79.',
+        value: 'Translates compliance standards into fast pattern recognition for non-technical users.',
+        tools: 'Figma, HTML/CSS · 6 inspected pages.',
+        slides: [
+          { src: 'assets/projects/nazeeh_brochure_p1.png', note: 'Page 01 (Cover): Bilingual anti-fraud depositor publication.' },
+          { src: 'assets/projects/nazeeh_brochure_p4.png', note: 'Page 04 (Smishing): Visual red-flag indicators on deceptive bank SMS.' },
+          { src: 'assets/projects/nazeeh_brochure_p5.png', note: 'Page 05 (BEC / CEO Fraud): Spoofed domain inspection cues.' },
+          { src: 'assets/projects/nazeeh_brochure_p6.png', note: 'Page 06 (IBAN Tampering): Supplier invoice verification checklist.' },
+          { src: 'assets/projects/nazeeh_brochure_p7.png', note: 'Page 07 (Social & SSO): Account-takeover awareness prompts.' },
+          { src: 'assets/projects/nazeeh_brochure_p8.png', note: 'Page 08 (Safeguards): Ten scannable compliance principles.' }
+        ]
+      },
+      cyber: {
+        title: 'Zero-Trust AI Cloud Workflow & Topology (Conceptual)',
+        cat: 'Conceptual Enterprise Security UI · Role: System Topology & Workflow Diagrams',
+        prob: 'Multi-hop zero-trust authorization paths remain abstract when buried in linear technical prose.',
+        sol: 'Structured directional node-to-resource topology schematics isolating perimeter risks from continuous checkpoints.',
+        value: 'Speeds up architectural alignment among security product leads, CISOs, and executive stakeholders.',
+        tools: 'Figma, Adobe Illustrator · 6 slides. Figures inside slides are illustrative conceptual metrics, not production benchmarks.',
+        slides: [
+          { src: 'assets/projects/cybersec_zerotrust_p1.png', note: 'Slide 01 (Cover): Enterprise zero-trust cloud positioning.' },
+          { src: 'assets/projects/cybersec_zerotrust_p2.png', note: 'Slide 02 (Exposure): Conceptual identity attack surface framing.' },
+          { src: 'assets/projects/cybersec_zerotrust_p3.png', note: 'Slide 03 (Perimeter Gap): Implicit trust vs. continuous verification.' },
+          { src: 'assets/projects/cybersec_zerotrust_p4.png', note: 'Slide 04 (Topology): Directional verification checkpoints across resources.' },
+          { src: 'assets/projects/cybersec_zerotrust_p5.png', note: 'Slide 05 (Containment): Conceptual anomaly isolation flow.' },
+          { src: 'assets/projects/cybersec_zerotrust_p6.png', note: 'Slide 06 (Policy): Enterprise governance overview.' }
+        ]
+      },
+      leadership: {
+        title: 'Leadership Path — Verified Paid Client Deliverable',
+        cat: 'Paid Upwork Contract ($52.50 Fixed · Aug 18–21, 2026) · 5.0 / 5.0 Rating',
+        prob: 'Initial minimal concept lacked enough representational storytelling for the client’s leadership curriculum.',
+        sol: 'Iterated directly from client feedback into a representational road-and-bridge progression visual.',
+        value: 'Demonstrates responsive, ego-free iteration and accountable client delivery rated 5.0 / 5.0 on Upwork.',
+        tools: 'Adobe Illustrator · Presentation & Training Visuals · 1.1 MB Original.',
+        slides: [
+          { src: 'assets/projects/leadership_skills_gap.jpg', note: 'Final Delivered Client Graphic: Directly referenced in the 5.0/5.0 Upwork review.' }
+        ]
+      },
+      crispr: {
+        title: 'CRISPR-Cas9 Gene Editing Deck (Independent Exploration)',
+        cat: 'Independent Design Exploration · Role: Scientific Storytelling & Diagrams',
+        prob: 'Dense molecular mechanisms lose clarity when presented as unbroken walls of technical copy.',
+        sol: 'Paired high-contrast editorial typography with 3-step molecular sequence visuals.',
+        value: 'Clarifies multi-stage mechanisms cleanly for non-specialist technical stakeholders.',
+        tools: 'Figma · 7 slides. Pipeline and market figures are conceptual placeholders, not clinical results.',
+        slides: [
+          { src: 'assets/projects/crispr_biotech_p1.png', note: 'Slide 01 (Cover): Editorial serif contrast and helix framing.' },
+          { src: 'assets/projects/crispr_biotech_p3.png', note: 'Slide 03 (Mechanism): Guide RNA → Cas9 Cut → Cell Repair 3-step flow.' },
+          { src: 'assets/projects/crispr_biotech_p6.png', note: 'Slide 06 (Delivery): Conceptual lipid nanoparticle overview.' },
+          { src: 'assets/projects/crispr_biotech_p7.png', note: 'Slide 07 (Pipeline): Exploratory milestone table layout.' },
+          { src: 'assets/projects/crispr_biotech_p8.png', note: 'Slide 08 (Market Framing): Conceptual deck visualization.' },
+          { src: 'assets/projects/crispr_biotech_p9.png', note: 'Slide 09 (Specificity): Comparative visual matrix.' },
+          { src: 'assets/projects/crispr_biotech_p11.png', note: 'Slide 11 (Summary): Structured closing layout.' }
+        ]
+      },
+      solar: {
+        title: 'Solar Energy Efficiency Report 2025 (Independent Exploration)',
+        cat: 'Independent Design Exploration · Role: CleanTech Data Hierarchy',
+        prob: 'Photovoltaic curves and regional specs are hard to compare across raw spreadsheet tables.',
+        sol: 'Organized solar efficiency comparisons and Noor Midelt hybrid context into modular executive KPI frames.',
+        value: 'Reduces cognitive load when comparing multi-variable energy benchmarks side by side.',
+        tools: 'Figma · 7 slides. Figures are conceptual synthesis explorations, not guaranteed plant output.',
+        slides: [
+          { src: 'assets/projects/solar_energy_p1.png', note: 'Slide 01 (Cover): Report cover hierarchy.' },
+          { src: 'assets/projects/solar_energy_p2.png', note: 'Slide 02 (Capacity): Macro deployment trend layout.' },
+          { src: 'assets/projects/solar_energy_p3.png', note: 'Slide 03 (Cell Tech): Comparative cell efficiency layout.' },
+          { src: 'assets/projects/solar_energy_p4.png', note: 'Slide 04 (Cost Curve): Levelized cost trajectory layout.' },
+          { src: 'assets/projects/solar_energy_p6.png', note: 'Slide 06 (Noor Midelt, Morocco): Hybrid CSP + PV reference module.' },
+          { src: 'assets/projects/solar_energy_p8.png', note: 'Slide 08 (Storage): Grid load-balancing diagram.' },
+          { src: 'assets/projects/solar_energy_p9.png', note: 'Slide 09 (Outlook): Summary projection layout.' }
+        ]
+      },
+      evidence: {
+        title: 'Verified Upwork & Deliverable Proof',
+        cat: 'Platform Proof · 1 Completed Contract (5.0 / 5.0)',
+        prob: 'Providing transparent verification of real completed client work and credentials.',
+        sol: 'Direct inspection of the delivered training visual and official Upwork screenshots.',
+        value: 'Confirms client responsiveness, platform verification, and continuous technical study.',
+        tools: 'Upwork Platform · Aug 18–21, 2026.',
+        slides: [
+          { src: 'assets/projects/leadership_skills_gap.jpg', note: '01 · Delivered Client Visual: Leadership Path infographic.' },
+          { src: 'assets/upwork/upwork-profile-top.png', note: '02 · Upwork Header: Fatima Zahra L. — UI/UX Designer | SaaS & Tech.' },
+          { src: 'assets/upwork/upwork-profile-feedback.png', note: '03 · Official 5.0★ Review & Project Catalog.' },
+          { src: 'assets/upwork/upwork-profile-certs.png', note: '04 · Verified Certifications & Experience History.' }
+        ]
+      }
+    };
+
+    // =========================================================================
+    // 3. HERO PHYSICS FIELD & DESKTOP DEPTH INTERACTION (REDUCED MOTION SAFE)
+    // =========================================================================
+    (function initHeroPhysics() {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      const canvas = document.getElementById('physicsFieldCanvas');
+
+      if (canvas && !reduced && window.innerWidth >= 768) {
+        const ctx = canvas.getContext('2d');
+        let w = 0, h = 0;
+        const pts = [];
+
+        function resize() {
+          w = canvas.width = canvas.offsetWidth;
+          h = canvas.height = canvas.offsetHeight;
+        }
+        window.addEventListener('resize', resize, { passive: true });
+        resize();
+
+        for (let i = 0; i < 24; i++) {
+          pts.push({
+            x: Math.random() * 1400,
+            y: Math.random() * 720,
+            vx: (Math.random() - 0.5) * 0.22,
+            vy: (Math.random() - 0.5) * 0.22
+          });
+        }
+
+        function tick() {
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < pts.length; i++) {
+            const p = pts[i];
+            p.x += p.vx;
+            p.y += p.vy;
+            if (p.x < 0 || p.x > w) p.vx *= -1;
+            if (p.y < 0 || p.y > h) p.vy *= -1;
+
+            ctx.beginPath();
+            ctx.arc(p.x, p.y, 1.35, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(56, 189, 248, 0.45)';
+            ctx.fill();
+
+            for (let j = i + 1; j < pts.length; j++) {
+              const q = pts[j];
+              const d = Math.hypot(p.x - q.x, p.y - q.y);
+              if (d < 150) {
+                ctx.beginPath();
+                ctx.moveTo(p.x, p.y);
+                ctx.lineTo(q.x, q.y);
+                ctx.strokeStyle = `rgba(59, 130, 246, ${(1 - d / 150) * 0.16})`;
+                ctx.lineWidth = 1;
+                ctx.stroke();
+              }
+            }
+          }
+          requestAnimationFrame(tick);
+        }
+        tick();
+      }
+
+      if (finePointer && !reduced) {
+        const wrap = document.getElementById('heroStageWrap');
+        const plane = document.getElementById('heroStagePlane');
+        if (wrap && plane) {
+          wrap.addEventListener('mousemove', (e) => {
+            const r = wrap.getBoundingClientRect();
+            const nx = (e.clientX - r.left) / r.width - 0.5;
+            const ny = (e.clientY - r.top) / r.height - 0.5;
+            plane.style.transform = `rotateY(${(nx * 5.5).toFixed(2)}deg) rotateX(${(-ny * 4).toFixed(2)}deg)`;
+          });
+          wrap.addEventListener('mouseleave', () => { plane.style.transform = ''; });
+        }
+      }
+    })();
+
+    // =========================================================================
+    // 4. INTERACTIVE STAGE SWITCHERS, FILTERS & SIGNAL CALIBRATION BENCH
+    // =========================================================================
+    let heroActiveSlide = 0;
+    function switchHeroView(idx, counterText, src, btn) {
+      heroActiveSlide = idx;
+      const img = document.getElementById('heroPreviewImg');
+      const counter = document.getElementById('heroStageCounter');
+      if (img) img.src = src;
+      if (counter) counter.textContent = counterText;
+      btn.parentElement.querySelectorAll('.view-pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    let activeFraudIdx = 0;
+    function switchFraud(idx, src, btn) {
+      activeFraudIdx = idx;
+      const img = document.getElementById('fraudMainImg');
+      if (img) img.src = src;
+      btn.parentElement.querySelectorAll('.rail-thumb').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    let activeNazeehIdx = 1;
+    function switchNazeeh(idx, src, btn) {
+      activeNazeehIdx = idx;
+      const img = document.getElementById('nazeehPhoneImg');
+      if (img) img.src = src;
+      btn.parentElement.querySelectorAll('.mini-pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    let activeCrisprIdx = 0;
+    let activeSolarIdx = 0;
+    function switchBinder(imgId, key, idx, src, btn) {
+      if (key === 'crispr') activeCrisprIdx = idx;
+      if (key === 'solar') activeSolarIdx = idx;
+      const img = document.getElementById(imgId);
+      if (img) img.src = src;
+      btn.parentElement.querySelectorAll('.mini-pill').forEach(b => {
+        b.classList.remove('active');
+        b.style.background = 'rgba(255,255,255,0.04)';
+        b.style.color = '#94A3B8';
+        b.style.borderColor = 'rgba(255,255,255,0.14)';
+      });
+      btn.classList.add('active');
+      btn.style.background = 'rgba(59,130,246,0.18)';
+      btn.style.color = '#F8FAFC';
+      btn.style.borderColor = 'rgba(59,130,246,0.45)';
+    }
+
+    function syncFilterCounts() {
+      const items = Array.from(document.querySelectorAll('.work-item'));
+      document.querySelectorAll('.filter-tab[data-filter]').forEach(btn => {
+        const key = btn.getAttribute('data-filter');
+        const count = key === 'all'
+          ? items.length
+          : items.filter(el => (el.getAttribute('data-cat') || '').split(/\s+/).includes(key)).length;
+        const base = btn.textContent.replace(/\s*\(\d+\)\s*$/, '');
+        btn.textContent = `${base} (${count})`;
+      });
+    }
+    syncFilterCounts();
+
+    function filterWork(cat, btn) {
+      document.querySelectorAll('.filter-tab').forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+
+      document.querySelectorAll('.work-item').forEach(el => {
+        const cats = (el.getAttribute('data-cat') || '').split(/\s+/);
+        const show = cat === 'all' || cats.includes(cat);
+        el.style.display = show ? '' : 'none';
+        if (show) el.classList.add('is-visible');
+      });
+
+      document.querySelectorAll('[data-group]').forEach(group => {
+        const groupCat = group.getAttribute('data-group');
+        group.style.display = (cat === 'all' || cat === groupCat) ? '' : 'none';
+      });
+    }
+
+    function selectStage(btn) {
+      document.querySelectorAll('.stage-item').forEach(s => s.classList.remove('active'));
+      btn.classList.add('active');
+    }
+
+    function setSignalMode(mode) {
+      const box = document.getElementById('signalConsole');
+      const wrap = document.getElementById('signalRowsWrap');
+      const readout = document.getElementById('signalReadout');
+      const pill = document.getElementById('signalStatusPill');
+      const bNoise = document.getElementById('btnNoise');
+      const bSignal = document.getElementById('btnSignal');
+
+      if (mode === 'noise') {
+        box.classList.add('is-noise');
+        bNoise.classList.add('active');
+        bSignal.classList.remove('active');
+        pill.textContent = 'UNPRIORITIZED LOG';
+        pill.style.color = '#FCA5A5';
+        readout.style.color = '#FCA5A5';
+        readout.textContent = '✕ Flat, unaligned strings force analysts to scan every record equally.';
+        wrap.innerHTML = `
+          <div class="signal-row"><span>TXN-3B7D9E · $1249</span><span>ok · 0.08 · 11:41</span></div>
+          <div class="signal-row"><span>TXN-9C0D2B · 12800 USD</span><span>flag_hi · 0.94 · review</span></div>
+          <div class="signal-row"><span>TXN-4D8G3H · $7230</span><span>blk · 0.88 · pending</span></div>
+        `;
+      } else {
+        box.classList.remove('is-noise');
+        bSignal.classList.add('active');
+        bNoise.classList.remove('active');
+        pill.textContent = 'SIGNAL LOCKED';
+        pill.style.color = '#38BDF8';
+        readout.style.color = '#38BDF8';
+        readout.textContent = '✓ Sorted by severity · Tabular currency aligned · Critical actions isolated.';
+        wrap.innerHTML = `
+          <div class="signal-row"><strong style="color:#FFFFFF;">TXN-9C0D2B</strong><span>$12,800.00</span><span style="color:#FCA5A5;">High (0.94)</span><span style="color:#FCA5A5;">Blocked</span></div>
+          <div class="signal-row"><strong style="color:#FFFFFF;">TXN-4D8G3H</strong><span>$7,230.00</span><span style="color:#FCA5A5;">High (0.88)</span><span style="color:#FCA5A5;">Blocked</span></div>
+          <div class="signal-row"><strong style="color:#FFFFFF;">TXN-3B7D9E</strong><span>$1,249.00</span><span style="color:#38BDF8;">Low (0.08)</span><span style="color:#38BDF8;">Approved</span></div>
+        `;
+      }
+    }
+
+    let activeEvIdx = 0;
+    const EV_LABELS = [
+      'Delivered Graphic (1.1 MB Original)',
+      'Official Upwork Profile Header',
+      'Official 5.0 ★ Review & Catalog',
+      'Official Certifications & History'
+    ];
+    function switchEvidence(idx, btn) {
+      activeEvIdx = idx;
+      document.querySelectorAll('.ev-tab').forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected', 'true');
+      document.getElementById('evImg').src = CASES.evidence.slides[idx].src;
+      document.getElementById('evCaption').textContent = EV_LABELS[idx];
+    }
+
+    // =========================================================================
+    // 5. FOCUS-TRAPPED KEYBOARD MODAL
+    // =========================================================================
+    let mKey = 'fraud';
+    let mIdx = 0;
+    let lastFocusedEl = null;
+
+    function openCaseModal(key, idx = 0, triggerEl = null) {
+      const c = CASES[key];
+      if (!c) return;
+      lastFocusedEl = triggerEl || document.activeElement;
+      mKey = key;
+      mIdx = Math.max(0, Math.min(idx, c.slides.length - 1));
+
+      document.getElementById('modalTitle').textContent = c.title;
+      document.getElementById('mCat').textContent = c.cat;
+      document.getElementById('mProb').textContent = c.prob;
+      document.getElementById('mSol').textContent = c.sol;
+      document.getElementById('mValue').textContent = c.value;
+      document.getElementById('mTools').textContent = c.tools;
+
+      const strip = document.getElementById('modalStrip');
+      strip.innerHTML = '';
+      c.slides.forEach((sl, i) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'film-thumb' + (i === mIdx ? ' active' : '');
+        btn.setAttribute('aria-label', `Inspect slide ${i + 1}`);
+        btn.onclick = () => showModalSlide(i);
+        const im = document.createElement('img');
+        im.src = sl.src;
+        im.alt = '';
+        im.loading = 'lazy';
+        btn.appendChild(im);
+        strip.appendChild(btn);
+      });
+
+      showModalSlide(mIdx);
+      const modal = document.getElementById('studioModal');
+      modal.classList.add('active');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      document.getElementById('modalCloseBtn').focus();
+    }
+
+    function showModalSlide(i) {
+      const c = CASES[mKey];
+      mIdx = (i + c.slides.length) % c.slides.length;
+      const sl = c.slides[mIdx];
+      const img = document.getElementById('modalImg');
+      img.src = sl.src;
+      img.alt = `${c.title} — slide ${mIdx + 1}`;
+      document.getElementById('mNote').textContent = sl.note;
+      document.getElementById('modalCounter').textContent =
+        `${String(mIdx + 1).padStart(2, '0')} / ${String(c.slides.length).padStart(2, '0')}`;
+      document.querySelectorAll('#modalStrip .film-thumb').forEach((t, n) => t.classList.toggle('active', n === mIdx));
+    }
+
+    function stepSlide(delta) { showModalSlide(mIdx + delta); }
+
+    function closeCaseModal() {
+      const modal = document.getElementById('studioModal');
+      modal.classList.remove('active');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+        lastFocusedEl.focus();
+      }
+    }
+
+    function getModalFocusables() {
+      const shell = document.querySelector('#studioModal .studio-shell');
+      if (!shell) return [];
+      const selector = 'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+      return Array.from(shell.querySelectorAll(selector)).filter(el => el.offsetParent !== null);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      const modal = document.getElementById('studioModal');
+      if (!modal.classList.contains('active')) return;
+
+      if (e.key === 'Escape') { e.preventDefault(); closeCaseModal(); return; }
+      if (e.key === 'ArrowRight') { e.preventDefault(); stepSlide(1); return; }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); stepSlide(-1); return; }
+
+      if (e.key === 'Tab') {
+        const focusables = getModalFocusables();
+        if (!focusables.length) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        const shell = document.querySelector('#studioModal .studio-shell');
+        if (!shell.contains(document.activeElement)) {
+          e.preventDefault();
+          (e.shiftKey ? last : first).focus();
+          return;
+        }
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    });
+
+    // =========================================================================
+    // 6. PROJECT BRIEF COPY (UPWORK-ONLY), DRAWER & CONSOLIDATED SCROLL MOTION
+    // =========================================================================
+    function buildBrief() {
+      const name = document.getElementById('cName').value.trim();
+      const company = document.getElementById('cCompany').value.trim();
+      const need = document.getElementById('cNeed').value;
+      const budget = document.getElementById('cBudget').value;
+      const brief = document.getElementById('cBrief').value.trim();
+      return {
+        valid: Boolean(name && brief),
+        body: `Name: ${name || '[Not filled]'}\nCompany / Role: ${company || '[Optional]'}\nScope: ${need}\nEstimated Investment: ${budget}\n\nProject Brief:\n${brief || '[Not filled]'}`
+      };
+    }
+
+    function handleBriefSubmit(e) {
+      e.preventDefault();
+      const { valid, body } = buildBrief();
+      const status = document.getElementById('formStatus');
+      if (!valid) {
+        status.style.color = '#FCA5A5';
+        status.textContent = 'Please complete your name and project context first.';
+        return;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(body)
+          .then(() => {
+            status.style.color = '#38BDF8';
+            status.textContent = '✓ Project brief copied to clipboard — paste directly into Upwork.';
+          })
+          .catch(() => {
+            status.style.color = '#93C5FD';
+            status.textContent = 'Clipboard permission blocked by browser — copy your brief manually to send via Upwork.';
+          });
+      } else {
+        status.style.color = '#93C5FD';
+        status.textContent = 'Clipboard API unavailable in this context — copy your brief manually to send via Upwork.';
+      }
+    }
+
+    function toggleDrawer() {
+      const drawer = document.getElementById('mobileDrawer');
+      const btn = document.getElementById('menuToggleBtn');
+      const isOpen = drawer.classList.toggle('open');
+      if (btn) btn.setAttribute('aria-expanded', String(isOpen));
+    }
+
+    (function initScrollMotion() {
+      const bar = document.getElementById('scrollProgress');
+      let progressTicking = false;
+
+      function updateProgress() {
+        progressTicking = false;
+        if (!bar) return;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+        bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+      }
+
+      function onProgressScroll() {
+        if (!progressTicking) {
+          progressTicking = true;
+          requestAnimationFrame(updateProgress);
+        }
+      }
+
+      window.addEventListener('scroll', onProgressScroll, { passive: true });
+      window.addEventListener('resize', onProgressScroll, { passive: true });
+      updateProgress();
+
+      const targets = Array.from(document.querySelectorAll('.panoramic-case, .editorial-spread, .folio-item, .proof-split'));
+      if (!targets.length) return;
+
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced || !('IntersectionObserver' in window)) {
+        targets.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+
+      targets.forEach(el => el.classList.add('reveal-item'));
+      let pending = targets.length;
+      let revealTicking = false;
+
+      function revealInViewport() {
+        const limit = window.innerHeight + 180;
+        targets.forEach(el => {
+          if (!el.classList.contains('is-visible') && el.getBoundingClientRect().top < limit) {
+            el.classList.add('is-visible');
+            if (io) io.unobserve(el);
+            pending -= 1;
+          }
+        });
+        if (pending <= 0) {
+          if (io) io.disconnect();
+          window.removeEventListener('scroll', onRevealScroll);
+        }
+      }
+
+      function onRevealScroll() {
+        if (!revealTicking && pending > 0) {
+          revealTicking = true;
+          requestAnimationFrame(() => {
+            revealTicking = false;
+            revealInViewport();
+          });
+        }
+      }
+
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting && !entry.target.classList.contains('is-visible')) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+            pending -= 1;
+          }
+        });
+        if (pending <= 0) {
+          io.disconnect();
+          window.removeEventListener('scroll', onRevealScroll);
+        }
+      }, { threshold: 0.01, rootMargin: '180px 0px 180px 0px' });
+
+      targets.forEach(el => io.observe(el));
+      window.addEventListener('scroll', onRevealScroll, { passive: true });
+      revealInViewport();
+    })();
+
+    // =========================================================================
+    // 7. CONTINUOUS AUTO-MOTION FOR GALLERIES & HERO STAGE
+    // =========================================================================
+    (function initContinuousAutoMotion() {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+      const modalEl = document.getElementById('studioModal');
+
+      function createAutoCycle(container, items, intervalMs) {
+        if (!container || items.length < 2) return;
+        let timer = null;
+        let step = 0;
+
+        items.forEach((btn, idx) => {
+          btn.addEventListener('click', () => { step = idx; });
+        });
+
+        function start() {
+          if (timer) return;
+          timer = setInterval(() => {
+            if (modalEl && modalEl.classList.contains('active')) return;
+            step = (step + 1) % items.length;
+            items[step].click();
+          }, intervalMs);
+        }
+
+        function stop() {
+          clearInterval(timer);
+          timer = null;
+        }
+
+        container.addEventListener('mouseenter', stop);
+        container.addEventListener('mouseleave', start);
+        container.addEventListener('focusin', stop);
+        container.addEventListener('focusout', (e) => {
+          if (!container.contains(e.relatedTarget)) start();
+        });
+
+        start();
+      }
+
+      createAutoCycle(
+        document.getElementById('heroStageWrap'),
+        Array.from(document.querySelectorAll('#heroStageWrap .view-pill')),
+        3200
+      );
+      createAutoCycle(
+        document.querySelector('.panoramic-stage'),
+        Array.from(document.querySelectorAll('.panoramic-rail .rail-thumb')),
+        3600
+      );
+      createAutoCycle(
+        document.querySelector('.nazeeh-table-stage'),
+        Array.from(document.querySelectorAll('.nazeeh-table-stage .mini-pill')),
+        3400
+      );
+    })();
+  </script>
+</body>
+</html>
